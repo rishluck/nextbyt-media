@@ -20,7 +20,7 @@ End captions with a question or "save this" prompt to drive comments and saves. 
 Design: polished and editorial. Use the brand colours and fonts, but vary composition (centred, split, big number, full-bleed mockup). Always check a contact sheet; fix crowding, edge-touching text or weak hierarchy before posting.
 
 ## Show real work first (Rishitha, 27 Nov 2026: fewer generic tips, show my work)
-- From the week starting 14 Dec 2026, most posts each week (at least 3 of 5) show real NextByt projects. Keep at most 1 tip post and 1 lead-driver post (free website check, DM "CHECK").
+- From the next batch (posts dated after 9 Dec 2026), most posts each week (at least 3 of 5) show real NextByt projects. Keep at most 1 tip post and 1 lead-driver post (free website check, DM "CHECK").
 - Rishitha approved showing and naming any project that is in the portfolio on nextbyt.uk. Take the images by screenshotting the portfolio pages on nextbyt.uk (Playwright, desktop 1440 wide and mobile 390 wide), then present them in branded frames: device mockups, before/after, scroll-through reels of the live page, a project carousel (brief, what we made, result).
 - Only show what is on nextbyt.uk. Never invent results, numbers or client quotes. If a project's details aren't on the site, describe only what's visible.
 - If nextbyt.uk can't be reached from the run (the egress proxy blocks it unless nextbyt.uk is allowed in claude.ai Settings > Capabilities), say so in the summary and fall back to the previous content mix for that week.
