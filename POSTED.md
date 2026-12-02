@@ -13,3 +13,8 @@
 | 2026-12-07 | Website glow-up: before/after reveal of invented demo brand Hollow Oak | Reel (15 s) | 2026/12/2026-12-07-glow-up.mp4 |
 | 2026-12-08 | Free website check: DM "CHECK" (lead driver) | Image (DM layout) | 2026/12/2026-12-08-free-check.png |
 | 2026-12-09 | 3 reasons Google can't find you (titles, Maps profile, answer real questions) | Reel (14 s countdown) | 2026/12/2026-12-09-get-found.mp4 |
+| 2026-12-10 | Post your Christmas cut-off: Royal Mail 2026 last posting dates (2nd class Fri 18 Dec, 1st class Mon 21 Dec) | Reel (9.5 s kinetic) | 2026/12/2026-12-10-christmas-cutoff.mp4 |
+| 2026-12-11 | Carousel: 5 questions to ask your web designer (ownership, editing, mobile, Google, total cost) | Carousel (7) | 2026/12/2026-12-11-hire-questions-1..7.png |
+| 2026-12-14 | Glow-up: would you buy from this site? Invented demo florist Fernwood, hook on frame 1 | Reel (10 s before/after) | 2026/12/2026-12-14-florist-glow-up.mp4 |
+| 2026-12-15 | New website in 2027? Free website check, DM "CHECK" (speed, mobile, Google) (lead driver) | Reel (10 s countdown) | 2026/12/2026-12-15-check-2027.mp4 |
+| 2026-12-16 | Website fix No. 01: your button says "Submit" (say what happens next) | Reel (10 s, reel_fix.html) | 2026/12/2026-12-16-website-fix-01.mp4 |
