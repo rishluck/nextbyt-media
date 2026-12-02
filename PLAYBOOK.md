@@ -19,6 +19,14 @@ Start a running series when it fits (for example a weekly "Website fix" tip) so 
 End captions with a question or "save this" prompt to drive comments and saves. English only. British spelling, £, no em dashes, no emoji, no hype words. One call to action pointing to nextbyt.uk (Instagram: "link in bio").
 Design: polished and editorial. Use the brand colours and fonts, but vary composition (centred, split, big number, full-bleed mockup). Always check a contact sheet; fix crowding, edge-touching text or weak hierarchy before posting.
 
+## Growth plan (Rishitha, 2 Dec 2026: "I don't have views")
+Data to 1 Dec: reels reached 62 to 231 people each; every image or carousel reached 5 or fewer (Instagram mostly 0). Average reel watch time 3.4 s. Zero comments. From the batch dated after 9 Dec:
+- 4 reels + 1 carousel per week. Reels 7 to 10 s, with the hook on frame 1 (finished design or a bold question). No slow logo intro; the logo goes at the end.
+- Set Instagram geolocation to Nottingham on every post, and put "Nottingham web designer" (or a close variant) in the first caption line and the alt text. Use 3 to 5 hashtags, not 7.
+- Tag the client (Instagram userTags) when showing their project from nextbyt.uk.
+- Each weekly summary reports: reach per reel (FB and IG), average watch time, comments, DMs. If reel reach hasn't risen after 2 weeks, change the hook style and test 18:00 instead of 12:00.
+- Plan doc for Rishitha: https://claude.ai/artifact/WyB5ii4fpq1zuMjSmAC84D
+
 ## Show real work first (Rishitha, 27 Nov 2026: fewer generic tips, show my work)
 - From the next batch (posts dated after 9 Dec 2026), most posts each week (at least 3 of 5) show real NextByt projects. Keep at most 1 tip post and 1 lead-driver post (free website check, DM "CHECK").
 - Rishitha approved showing and naming any project that is in the portfolio on nextbyt.uk. Take the images by screenshotting the portfolio pages on nextbyt.uk (Playwright, desktop 1440 wide and mobile 390 wide), then present them in branded frames: device mockups, before/after, scroll-through reels of the live page, a project carousel (brief, what we made, result).
