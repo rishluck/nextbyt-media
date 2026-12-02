@@ -16,7 +16,7 @@ async def main():
             await pg.evaluate(f'renderFrame({t})')
             png=await pg.screenshot(type='jpeg',quality=95)
             ff.stdin.write(png)
-            if f%30==0: open(f'/tmp/f{f:04d}.jpg','wb').write(png)
+            if f%30==0: open(OUT.rsplit('.',1)[0]+f'_f{f:04d}.jpg','wb').write(png)
         await b.close()
     ff.stdin.close(); ff.wait()
 asyncio.run(main())

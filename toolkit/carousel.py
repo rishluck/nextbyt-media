@@ -40,7 +40,7 @@ def slide(s,i,n):
         mid=f'<div class="mid"><div class="myth">Myth</div><div class="mq">{s["myth"]}</div><div class="rule"></div><div class="fact">Fact</div><h2>{s["h2"]}</h2><div class="fx">{s["fx"]}</div></div>'
         foot='<div class="foot"><div class="swipe">Swipe &rarr;</div><div class="url">NEXTBYT.UK</div></div>'
     elif s['kind']=='check':
-        mid=f'<div class="mid"><div class="cn">{s["n"]}</div><div class="cl"><span class="box">&#10003;</span>{s.get("label","Check")}</div><h2>{s["h2"]}</h2><div class="fx">{s["fx"]}</div></div>'
+        mid=f'<div class="mid"><div class="cn">{s["n"]}</div><div class="cl"><span class="box">{s.get("mark","&#10003;")}</span>{s.get("label","Check")}</div><h2>{s["h2"]}</h2><div class="fx">{s["fx"]}</div></div>'
         foot='<div class="foot"><div class="swipe">Swipe &rarr;</div><div class="url">NEXTBYT.UK</div></div>'
     else:
         mid=f'<div class="mid"><div class="tag">{s["tag"]}</div><h1 style="font-size:104px">{s["h1"]}</h1><div class="sub">{s["sub"]}</div></div>'
