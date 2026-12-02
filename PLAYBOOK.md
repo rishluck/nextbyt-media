@@ -19,6 +19,15 @@ Start a running series when it fits (for example a weekly "Website fix" tip) so 
 End captions with a question or "save this" prompt to drive comments and saves. English only. British spelling, £, no em dashes, no emoji, no hype words. One call to action pointing to nextbyt.uk (Instagram: "link in bio").
 Design: polished and editorial. Use the brand colours and fonts, but vary composition (centred, split, big number, full-bleed mockup). Always check a contact sheet; fix crowding, edge-touching text or weak hierarchy before posting.
 
+## Design in Canva (Rishitha, 2 Dec 2026: the hand-coded designs don't look good enough, use Canva)
+- Images and carousels: design them with Canva create-design (format "Instagram Post (Portrait)", 1080x1350). Brief every design with: NextByt, Nottingham studio; luxury editorial look; near-black #0d0a09 background; copper #cf6429 and gold #d4a070 accents; cream text; DM Sans headline with ONE accent word in gold Cormorant Garamond italic; small NEXTBYT wordmark; nextbyt.uk at the bottom; one CTA; real device mockups or real project screenshots; no emoji; British English. For a carousel, brief every slide in one design.
+- Approved reference look: Canva design DAHck3V9_O8 ("Is your website actually working?", laptop mockup). Match it.
+- Check each design with read-design thumbnails. Fix overflow or wrong text with edit-design, then commit it (these are Claude's own NextByt drafts, approved by Rishitha to be made and published without per-design sign-off).
+- Export with export-design (png, 1080x1350), download from export-download.canva.com, commit to this repo under YYYY/MM/, then schedule from raw.githubusercontent.com as before. Never give Buffer the Canva export link: it expires.
+- File every design in the Canva folder NextByt Social (FAHcBi__aLc).
+- If export-download.canva.com is blocked by the proxy (needs adding in claude.ai Settings > Capabilities), fall back to the toolkit/ templates for that week and say so in the summary.
+- Reels: keep using toolkit/ until Canva video export can be downloaded; then try Canva create-video for reels too.
+
 ## Growth plan (Rishitha, 2 Dec 2026: "I don't have views")
 Data to 1 Dec: reels reached 62 to 231 people each; every image or carousel reached 5 or fewer (Instagram mostly 0). Average reel watch time 3.4 s. Zero comments. From the batch dated after 9 Dec:
 - 4 reels + 1 carousel per week. Reels 7 to 10 s, with the hook on frame 1 (finished design or a bold question). No slow logo intro; the logo goes at the end.
