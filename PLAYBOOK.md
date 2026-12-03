@@ -45,6 +45,13 @@ Data to 1 Dec: reels reached 62 to 231 people each; every image or carousel reac
 - Only show what is on nextbyt.uk. Never invent results, numbers or client quotes. If a project's details aren't on the site, describe only what's visible.
 - If nextbyt.uk can't be reached from the run (the egress proxy blocks it unless nextbyt.uk is allowed in claude.ai Settings > Capabilities), say so in the summary and fall back to the previous content mix for that week.
 
+## Work to show (Rishitha, 3 Dec 2026: "use all", remove Dr Paul)
+Rotate through all of these, one or two a week, most recent first not repeated (check POSTED.md):
+- nextbyt.uk portfolio: Aspley Fish Bar, AURIS (used 14 Dec), Malabar Hill (concept), ReadWave (UI/UX case study), Sephora redesign (self-initiated concept: always say "concept", never imply Sephora is a client), SK Chem Solutions, Vitly Nutrition (used 11 Dec). Images: https://nextbyt.uk/images/portfolio/<Project>/.
+- NEVER show Dr Paul (Rishitha, 3 Dec 2026), not even from nextbyt.uk.
+- NextByt design concepts made in Claude chats (her artifacts, render with Playwright from Artifact read, label as "Design concept by NextByt"): Northline Freight (https://claude.ai/artifact/CkSbedg4To9sncz39k7A2W, used 16 Dec), Ella Ridge Tea (https://claude.ai/artifact/MumD7Bz6fp3PDacqbqj9Nq), Cargo Service Web Design canvas (https://claude.ai/artifact/K2pycWXESDq9o3xmSjH4Zw).
+- Jim Steel Garage website example (https://claude.ai/artifact/YYeDEXzyxHxeSjaL5VqkNW): ask Rishitha before posting, it may be a real business.
+
 ## Rules
 - Never name a client or show client work that isn't on nextbyt.uk without Rishitha's yes. Never quote prices other than Starter £399 and Growth £899 (Enterprise custom). Never invent offers, discounts or free services.
 - Follow the brand guide (Projects doc claude/nextbyt-brand-guide.md): black #0d0a09 ground, one DM Sans headline with one gold Cormorant italic accent word, copper pill CTA, NEXTBYT wordmark top left.

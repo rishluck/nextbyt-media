@@ -17,6 +17,6 @@
 | 2026-12-11 | Project spotlight: Vitly Nutrition Shopify store (real portfolio work from nextbyt.uk) | Carousel (6, project slides) | 2026/12/2026-12-11-vitly-project-1..6.png |
 | 2026-12-14 | Project spotlight: AURIS luxury fashion Shopify store, scroll-through (real portfolio work) | Reel (10.5 s, reel_scroll.html) | 2026/12/2026-12-14-auris-scroll.mp4 |
 | 2026-12-15 | New website in 2027? Free website check, DM "CHECK" (speed, mobile, Google) (lead driver) | Reel (10 s countdown) | 2026/12/2026-12-15-check-2027.mp4 |
-| 2026-12-16 | Website fix No. 01: your button says "Submit" (say what happens next) | Reel (10 s, reel_fix.html) | 2026/12/2026-12-16-website-fix-01.mp4 |
+| 2026-12-16 | Design concept: Northline Freight website, scroll-through (NextByt concept from Claude design chats) | Reel (10.5 s, reel_scroll.html) | 2026/12/2026-12-16-northline-concept.mp4 |
 
-Unused (built 2 Dec, replaced by portfolio posts, free for a later week): hire-questions carousel (2026/12/2026-12-11-hire-questions-*.png), Fernwood florist glow-up reel (2026/12/2026-12-14-florist-glow-up.mp4).
+Unused (built 2 Dec, replaced by portfolio posts, free for a later week): hire-questions carousel (2026/12/2026-12-11-hire-questions-*.png), Fernwood florist glow-up reel (2026/12/2026-12-14-florist-glow-up.mp4), Website fix No. 01 reel (2026/12/2026-12-16-website-fix-01.mp4, start the Wednesday series with it).
