@@ -30,7 +30,12 @@ h2{margin-top:22px;font-weight:500;font-size:78px;line-height:1.05;letter-spacin
 .cn{font-family:'Cormorant';font-style:italic;font-weight:500;font-size:220px;line-height:1;color:#d4a070}
 .cl{margin-top:36px;font-family:'Josefin';letter-spacing:7px;font-size:24px;color:#f0a46e;text-transform:uppercase}
 .box{display:inline-flex;width:46px;height:46px;border:2px solid #cf6429;border-radius:12px;align-items:center;justify-content:center;margin-right:22px;vertical-align:middle;font-size:28px;color:#d4a070}
-.url{font-family:'Josefin';letter-spacing:5px;font-size:24px;color:#9a8a82}'''
+.url{font-family:'Josefin';letter-spacing:5px;font-size:24px;color:#9a8a82}
+.shot{margin-top:44px;flex:1;min-height:0;border-radius:24px;overflow:hidden;border:1px solid #2a2018;box-shadow:0 30px 80px rgba(0,0,0,.55);display:flex;flex-direction:column;background:#141010}
+.shot .sb{height:40px;flex:none;background:#1c1614;display:flex;align-items:center;gap:10px;padding:0 20px}.shot .sb i{width:12px;height:12px;border-radius:50%;background:#3a2e28}
+.shot img{width:100%;flex:1;min-height:0;object-fit:cover;object-position:top center;display:block}
+.pj{display:flex;flex-direction:column;flex:1;min-height:0;margin-top:56px}
+.pj h2{font-size:70px}.pj .fx{font-size:32px;margin-top:22px}'''
 def slide(s,i,n):
     top=f'<div class="top"><div class="brand">{MARK}<div class="word">NEXT<span>BYT</span></div></div><div class="num">{i:02d} / {n:02d}</div></div>'
     if s['kind']=='cover':
@@ -42,6 +47,9 @@ def slide(s,i,n):
     elif s['kind']=='check':
         mid=f'<div class="mid"><div class="cn">{s["n"]}</div><div class="cl"><span class="box">{s.get("mark","&#10003;")}</span>{s.get("label","Check")}</div><h2>{s["h2"]}</h2><div class="fx">{s["fx"]}</div></div>'
         foot='<div class="foot"><div class="swipe">Swipe &rarr;</div><div class="url">NEXTBYT.UK</div></div>'
+    elif s['kind']=='project':
+        mid=f'<div class="pj"><div class="tag">{s["tag"]}</div><h2>{s["h2"]}</h2><div class="fx">{s["fx"]}</div><div class="shot"><div class="sb"><i></i><i></i><i></i></div><img src="{s["img"]}" style="object-position:{s.get("pos","top center")}"></div></div>'
+        foot='<div class="foot" style="margin-top:44px"><div class="swipe">Swipe &rarr;</div><div class="url">NEXTBYT.UK</div></div>'
     else:
         mid=f'<div class="mid"><div class="tag">{s["tag"]}</div><h1 style="font-size:104px">{s["h1"]}</h1><div class="sub">{s["sub"]}</div></div>'
         foot=f'<div class="foot"><div class="btn">{s["cta"]}<div class="chip">&rarr;</div></div><div class="url">NEXTBYT.UK</div></div>'

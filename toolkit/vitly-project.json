@@ -1,0 +1,48 @@
+{
+"slug": "2026-12-11-vitly-project",
+"slides": [
+{
+"kind": "project",
+"tag": "Project spotlight &middot; Shopify",
+"h2": "A store built to <em>convert.</em>",
+"fx": "Vitly Nutrition, UK vitamin gummies.<br>Swipe to see what we made.",
+"img": "Vitly_Full.jpg"
+},
+{
+"kind": "project",
+"tag": "The brief",
+"h2": "Bright brand, serious <em>trust.</em>",
+"fx": "Vitly is a UK, B Corp Certified gummy vitamin brand.<br>They needed a store as bold as their packaging.",
+"img": "Vitly_Full.jpg",
+"pos": "center 62%"
+},
+{
+"kind": "project",
+"tag": "What we made",
+"h2": "Every section, <em>designed.</em>",
+"fx": "Bestsellers, a trust bar and the brand story,<br>each with its own job in the journey.",
+"img": "Vitly_2.jpg"
+},
+{
+"kind": "project",
+"tag": "Campaigns",
+"h2": "Sections that <em>pop.</em>",
+"fx": "Campaign blocks and a scrolling marquee keep<br>the homepage fresh without a redesign.",
+"img": "Vitly_3.jpg"
+},
+{
+"kind": "project",
+"tag": "Photography",
+"h2": "Built to be <em>remembered.</em>",
+"fx": "Bold lifestyle photography, with a newsletter<br>signup to bring shoppers back.",
+"img": "Vitly_4.jpg"
+},
+{
+"kind": "end",
+"tag": "Your turn",
+"h1": "Want a store like <em>this?</em>",
+"sub": "Shopify stores and websites from<br>a friendly Nottingham studio.",
+"cta": "Start your Shopify project"
+}
+]
+}

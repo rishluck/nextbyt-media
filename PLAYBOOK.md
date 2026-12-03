@@ -28,6 +28,7 @@ Design: polished and editorial. Use the brand colours and fonts, but vary compos
 - Export with export-design (png, 1080x1350), download from export-download.canva.com, commit to this repo under YYYY/MM/, then schedule from raw.githubusercontent.com as before. Never give Buffer the Canva export link: it expires.
 - File every design in the Canva folder NextByt Social (FAHcBi__aLc).
 - If export-download.canva.com is blocked by the proxy (needs adding in claude.ai Settings > Capabilities), fall back to the toolkit/ templates for that week and say so in the summary.
+- Canva create-design does NOT work for portfolio posts (3 Dec 2026 test): it redraws the supplied screenshots as fake editable layouts with garbled text and misspelt client names, and ignores the 1080x1350 size. For real project work use toolkit/carousel.py kind "project" (tag, h2, fx, img, optional pos) with the real screenshots, and toolkit/reel_scroll.html (put the project's full-page image in place of PROJECT_FULLPAGE.jpg) for scroll-through reels. Portfolio images are at https://nextbyt.uk/images/portfolio/<Project>/.
 - Reels: keep using toolkit/ until Canva video export can be downloaded; then try Canva create-video for reels too.
 
 ## Growth plan (Rishitha, 2 Dec 2026: "I don't have views")
