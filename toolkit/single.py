@@ -1,6 +1,6 @@
 # Alternative single-image layouts (1080x1350) so weeks don't repeat build.py's list card.
 # Usage: python3 single.py file.json   (replace TOOLKIT_DIR first, as with build.py)
-# Layouts: "date" (big framed date + headline), "dm" (headline + DM chat mockup lead driver)
+# Layouts: "date" (big framed date + headline), "dm" (headline + DM chat mockup lead driver), "report" (headline + website check report card, see week3.json)
 import json, sys, asyncio, re
 from playwright.async_api import async_playwright
 D='TOOLKIT_DIR'
@@ -41,6 +41,17 @@ h1 em{font-family:'Cormorant';font-style:italic;font-weight:500;color:#d4a070;fo
 .me{align-self:flex-end;background:linear-gradient(#ee8a4c,#cf6429);color:#0d0a09;border-radius:30px 30px 8px 30px;padding:20px 36px;font-size:40px;font-weight:500;letter-spacing:4px}
 .them{align-self:flex-start;max-width:720px;background:#1c1614;border:1px solid #2a2018;border-radius:30px 30px 30px 8px;padding:24px 32px;font-size:29px;font-weight:300;line-height:1.4;color:#f5f0ea}
 .them b{font-weight:500;color:#d4a070}
+/* report layout */
+.rep{margin-top:52px;background:#141010;border:1px solid #2a2018;border-radius:28px;padding:34px 44px 18px}
+.rh{display:flex;justify-content:space-between;align-items:center;padding-bottom:24px;border-bottom:1px solid #2a2018}
+.rh .t{font-family:'Josefin';letter-spacing:6px;font-size:22px;color:#9a8a82;text-transform:uppercase}
+.rh .s{font-size:24px;color:#5a4a42}
+.row{display:flex;align-items:center;gap:28px;padding:20px 0;border-bottom:1px solid #1f1814}
+.row:last-child{border-bottom:0}
+.ring{width:50px;height:50px;flex:none;border-radius:50%;border:2px solid #cf6429;display:flex;align-items:center;justify-content:center;color:#d4a070;font-size:26px}
+.rl{font-size:34px;font-weight:500;width:200px;flex:none}
+.rd{font-size:27px;font-weight:300;color:#9a8a82;line-height:1.3}
+.row.hi .rl{color:#d4a070}.row.hi .ring{background:linear-gradient(#ee8a4c,#cf6429);color:#0d0a09;border-color:transparent}
 '''
 def top(right=''):
     return f'<div class="top"><div class="brand">{MARK}<div class="word">NEXT<span>BYT</span></div></div>{right}</div>'
@@ -52,6 +63,11 @@ def page(p):
         mid=f'''<div class="dwrap"><div class="frame"><i class="a"></i><i class="b"></i><i class="c"></i><i class="d"></i><div class="dn">{p["day"]}</div><div class="dm">{p["month"]}</div></div>
 <div class="dside"><div class="tag">{p["tag"]}</div><div class="big">{p["side"]}</div></div></div>
 <h1 class="dh">{p["h1"]}</h1><div class="body dbody">{p["body"]}</div>'''
+    elif p['layout']=='report':
+        glow='<div class="glow" style="left:-460px;bottom:-520px"></div>'
+        rows=''.join(f'<div class="row{" hi" if r[0]=="hi" else ""}"><div class="ring">{"&rarr;" if r[0]=="hi" else "&#10003;"}</div><div class="rl">{r[1]}</div><div class="rd">{r[2]}</div></div>' for r in p['rows'])
+        mid=f'''<div class="tag" style="margin-top:64px">{p["tag"]}</div><h1 style="margin-top:24px;{p.get("h1style","")}">{p["h1"]}</h1>
+<div class="rep"><div class="rh"><div class="t">{p["rtitle"]}</div><div class="s">{p["rsub"]}</div></div>{rows}</div>'''
     else:
         glow='<div class="glow" style="right:-420px;bottom:-420px"></div>'
         msgs=''.join(f'<div class="{w}">{t}</div>' for w,t in p['chat'])

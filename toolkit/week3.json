@@ -1,0 +1,39 @@
+[
+{
+"slug": "2026-12-18-closed-not-closed",
+"layout": "report",
+"tag": "Free website check",
+"h1": "Closed for Christmas?<br>Your website <em>isn't.</em>",
+"rtitle": "Your website check",
+"rsub": "Free &middot; DM CHECK",
+"rows": [
+[
+"ok",
+"Speed",
+"Load time on a phone signal"
+],
+[
+"ok",
+"Mobile",
+"How it works on a small screen"
+],
+[
+"ok",
+"Clarity",
+"Do people get what you do?"
+],
+[
+"ok",
+"Google",
+"Search results and Maps"
+],
+[
+"hi",
+"Your fix",
+"What to sort first in January"
+]
+],
+"cta": "DM us CHECK",
+"h1style": "font-size:80px"
+}
+]
