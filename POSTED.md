@@ -18,5 +18,10 @@
 | 2026-12-14 | Project spotlight: AURIS luxury fashion Shopify store, scroll-through (real portfolio work) | Reel (10.5 s, reel_scroll.html) | 2026/12/2026-12-14-auris-scroll.mp4 |
 | 2026-12-15 | New website in 2027? Free website check, DM "CHECK" (speed, mobile, Google) (lead driver) | Reel (10 s countdown) | 2026/12/2026-12-15-check-2027.mp4 |
 | 2026-12-16 | Design concept: Northline Freight website, scroll-through (NextByt concept from Claude design chats) | Reel (10.5 s, reel_scroll.html) | 2026/12/2026-12-16-northline-concept.mp4 |
+| 2026-12-17 | Project spotlight: Aspley Fish Bar, Nottingham chippy brand and website, scroll-through (real portfolio work) | Reel (10 s, reel_scroll_aspley.html) | 2026/12/2026-12-17-aspley-scroll.mp4 |
+| 2026-12-18 | Closed for Christmas? Your website isn't. Free website check, DM "CHECK" (bank holiday Mon 28 Dec) (lead driver) | Image (report layout, single.py) | 2026/12/2026-12-18-closed-not-closed.png |
+| 2026-12-21 | 2026 in review: our year in work (Aspley, AURIS, Vitly, SK Chem, ReadWave). Facebook only: Instagram post was blocked in the run, assets ready | Carousel (7, project slides) | 2026/12/2026-12-21-year-in-work-1..7.png |
+| 2026-12-22 | ReadWave UI/UX case study: designing a blog people stay on, 4 screens (real portfolio work) | Reel (10 s, reel_screens.html) | 2026/12/2026-12-22-readwave-screens.mp4 |
+| 2026-12-23 | Website fix No. 01: your button says "Submit" (series starts) | Reel (10 s, reel_fix.html) | 2026/12/2026-12-16-website-fix-01.mp4 |
 
-Unused (built 2 Dec, replaced by portfolio posts, free for a later week): hire-questions carousel (2026/12/2026-12-11-hire-questions-*.png), Fernwood florist glow-up reel (2026/12/2026-12-14-florist-glow-up.mp4), Website fix No. 01 reel (2026/12/2026-12-16-website-fix-01.mp4, start the Wednesday series with it).
+Unused (built 2 Dec, replaced by portfolio posts, free for a later week): hire-questions carousel (2026/12/2026-12-11-hire-questions-*.png), Fernwood florist glow-up reel (2026/12/2026-12-14-florist-glow-up.mp4) (Website fix No. 01 now used on 23 Dec).

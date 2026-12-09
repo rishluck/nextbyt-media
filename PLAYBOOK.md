@@ -16,7 +16,7 @@ Every week MUST mix formats. Never use the same layout two days running. Each we
 Rotate themes: website tips, branding, Shopify, getting found on Google and AI search, social media tips, small business advice, behind the scenes of the design process, seasonal and UK calendar moments (Christmas, New Year, Valentine's, Small Business Saturday, etc.).
 Before planning each week: run a web search for current Instagram/TikTok trends, formats and UK small business news for that week, and use 1 or 2 that genuinely fit a premium design studio. Skip trends that are silly, off-brand or use copyrighted audio/characters.
 Start a running series when it fits (for example a weekly "Website fix" tip) so followers come back.
-Running series: "Website fix" every Wednesday, started 16 Dec 2026 with No. 01 (button text). Use toolkit/reel_fix.html: change the episode number, headline, the ugly/good demo elements, caption and chips. Next is No. 02.
+Running series: "Website fix" every Wednesday, starts 23 Dec 2026 with No. 01 (button text; the 16 Dec slot went to Northline). Use toolkit/reel_fix.html: change the episode number, headline, the ugly/good demo elements, caption and chips. Next is No. 02.
 Instagram geolocation: Buffer drops {text:"Nottingham"} without a location id (geolocation came back null on 2 Dec run); needs a real Instagram location id.
 End captions with a question or "save this" prompt to drive comments and saves. English only. British spelling, £, no em dashes, no emoji, no hype words. One call to action pointing to nextbyt.uk (Instagram: "link in bio").
 Design: polished and editorial. Use the brand colours and fonts, but vary composition (centred, split, big number, full-bleed mockup). Always check a contact sheet; fix crowding, edge-touching text or weak hierarchy before posting.
@@ -64,6 +64,9 @@ Rotate through all of these, one or two a week, most recent first not repeated (
 - Carousel slide kinds: cover, myth, check (big number + ticked label + headline, for checklists), end.
 - Alternative single-image layouts: `python3 single.py weekN.json` with layout "date" (framed big date, for calendar moments) or "dm" (DM chat mockup, for the free website check). See toolkit/week2.json.
 - Reel: edit the scene text in toolkit/reel.html (kinetic type), reel_beforeafter.html (browser wipe reveal of an invented demo site) or reel_countdown.html (3-2-1 countdown with progress bar), then run `python3 render_reel.py <file.html> <out.mp4> <seconds>`. Frames are saved every second to /tmp/fNNNN.jpg; check them before uploading.
+- Buffer upload_asset is refused (connector needs extra permissions, 9 Dec 2026). create_post works with assets given by URL: {"video":{"url":RAW_URL}} or {"image":{"url":RAW_URL,"metadata":{"altText":...}}}.
+- New 9 Dec 2026: reel_screens.html (screens slide in one by one in a browser frame with a big 01/04 counter, for UI/UX case studies), reel_scroll_aspley.html, single.py layout "report" (website check report card, week3.json). Portfolio jpgs are downloaded per run from nextbyt.uk, not committed.
+- Canva export-download.canva.com still returned 403 on 9 Dec 2026, so images were built with toolkit/.
 - Upload to this repo under YYYY/MM/YYYY-MM-DD-slug.ext, push to main, then use https://raw.githubusercontent.com/rishluck/nextbyt-media/main/<path> as the Buffer asset URL. Confirm HTTP 200 first.
 - Schedule with Buffer create_post, mode customScheduled, dueAt YYYY-MM-DDT12:00:00 with the London offset (+00:00 in winter, +01:00 in summer).
 - Add each post to POSTED.md.
