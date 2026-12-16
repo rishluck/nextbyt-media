@@ -24,4 +24,10 @@
 | 2026-12-22 | ReadWave UI/UX case study: designing a blog people stay on, 4 screens (real portfolio work) | Reel (10 s, reel_screens.html) | 2026/12/2026-12-22-readwave-screens.mp4 |
 | 2026-12-23 | Website fix No. 01: your button says "Submit" (series starts) | Reel (10 s, reel_fix.html) | 2026/12/2026-12-16-website-fix-01.mp4 |
 
+| 2026-12-24 | Project spotlight: SK Chem Solutions B2B website, "Built for buyers, not browsers" (real portfolio work) (Buffer DRAFT, awaiting approval) | Reel (10 s, reel_phones.html) | 2026/12/2026-12-24-skchem-phones.mp4 |
+| 2026-12-25 | Christmas Day: Malabar Hill resort website concept, "Designing for the art of escape" (portfolio concept) (Buffer DRAFT) | Image (single.py mockup layout) | 2026/12/2026-12-25-malabar-escape.png |
+| 2026-12-28 | Five website fixes before January (footer year, Christmas banners, test enquiry, phone speed, Google hours) + free website check, DM "CHECK" (lead driver) (Buffer DRAFT) | Carousel (7, check slides) | 2026/12/2026-12-28-before-january-1..7.png |
+| 2026-12-29 | Sephora homepage redesign concept, "Redesigning a beauty giant" (self-initiated concept, not a client) (Buffer DRAFT) | Reel (10.5 s, reel_scroll_sephora.html) | 2026/12/2026-12-29-sephora-concept.mp4 |
+| 2026-12-30 | Website fix No. 02: your phone number can't be tapped (tap to call, email, Maps) (Buffer DRAFT) | Reel (10 s, reel_fix_02.html) | 2026/12/2026-12-30-website-fix-02.mp4 |
+
 Unused (built 2 Dec, replaced by portfolio posts, free for a later week): hire-questions carousel (2026/12/2026-12-11-hire-questions-*.png), Fernwood florist glow-up reel (2026/12/2026-12-14-florist-glow-up.mp4) (Website fix No. 01 now used on 23 Dec).

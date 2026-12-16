@@ -16,7 +16,7 @@ Every week MUST mix formats. Never use the same layout two days running. Each we
 Rotate themes: website tips, branding, Shopify, getting found on Google and AI search, social media tips, small business advice, behind the scenes of the design process, seasonal and UK calendar moments (Christmas, New Year, Valentine's, Small Business Saturday, etc.).
 Before planning each week: run a web search for current Instagram/TikTok trends, formats and UK small business news for that week, and use 1 or 2 that genuinely fit a premium design studio. Skip trends that are silly, off-brand or use copyrighted audio/characters.
 Start a running series when it fits (for example a weekly "Website fix" tip) so followers come back.
-Running series: "Website fix" every Wednesday, starts 23 Dec 2026 with No. 01 (button text; the 16 Dec slot went to Northline). Use toolkit/reel_fix.html: change the episode number, headline, the ugly/good demo elements, caption and chips. Next is No. 02.
+Running series: "Website fix" every Wednesday, starts 23 Dec 2026 with No. 01 (button text; the 16 Dec slot went to Northline). Copy toolkit/reel_fix.html (No. 02 is reel_fix_02.html, tap-to-call): change the episode number, headline, the ugly/good demo elements, caption and chips. Next is No. 03 (6 Jan 2027).
 Instagram geolocation: Buffer drops {text:"Nottingham"} without a location id (geolocation came back null on 2 Dec run); needs a real Instagram location id.
 End captions with a question or "save this" prompt to drive comments and saves. English only. British spelling, £, no em dashes, no emoji, no hype words. One call to action pointing to nextbyt.uk (Instagram: "link in bio").
 Design: polished and editorial. Use the brand colours and fonts, but vary composition (centred, split, big number, full-bleed mockup). Always check a contact sheet; fix crowding, edge-touching text or weak hierarchy before posting.
@@ -70,6 +70,9 @@ Rotate through all of these, one or two a week, most recent first not repeated (
 - Upload to this repo under YYYY/MM/YYYY-MM-DD-slug.ext, push to main, then use https://raw.githubusercontent.com/rishluck/nextbyt-media/main/<path> as the Buffer asset URL. Confirm HTTP 200 first.
 - Schedule with Buffer create_post, mode customScheduled, dueAt YYYY-MM-DDT12:00:00 with the London offset (+00:00 in winter, +01:00 in summer).
 - Add each post to POSTED.md.
+- 16 Dec 2026 run: auto mode blocked create_post with customScheduled (publishing), so the week of 24-30 Dec was saved as Buffer drafts with dates set (saveToDraft true). Rishitha approves them in Buffer. If scheduling is blocked again, do the same and say so in the summary.
+- New 16 Dec 2026: reel_phones.html (three phone mockups fanned + desktop card, for mobile-first projects), reel_scroll_sephora.html, single.py layout "mockup" (laptop + second screen + palette row, week4.json). Unused portfolio items left: Ella Ridge Tea, Cargo canvas (concepts), Jim Steel (ask first).
+- Results to 16 Dec: best post was the timely Royal Mail cut-off reel (Facebook reach 97); portfolio reels reached 1 to 18; Instagram reach near zero; no comments. Lean towards timely, practical tips with a portfolio piece alongside.
 
 ## Canva copies (Rishitha, 26 Nov 2026: keep building here, and also save editable copies in Canva each week)
 - Canva folder "NextByt Social": FAHcBi__aLc.
