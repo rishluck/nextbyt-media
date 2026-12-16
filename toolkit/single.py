@@ -1,6 +1,6 @@
 # Alternative single-image layouts (1080x1350) so weeks don't repeat build.py's list card.
 # Usage: python3 single.py file.json   (replace TOOLKIT_DIR first, as with build.py)
-# Layouts: "date" (big framed date + headline), "dm" (headline + DM chat mockup lead driver), "report" (headline + website check report card, see week3.json)
+# Layouts: "mockup" (headline + laptop mockup with an overlapping second screen and a palette row, for project or concept spotlights, see week4.json), "date" (big framed date + headline), "dm" (headline + DM chat mockup lead driver), "report" (headline + website check report card, see week3.json)
 import json, sys, asyncio, re
 from playwright.async_api import async_playwright
 D='TOOLKIT_DIR'
@@ -52,6 +52,19 @@ h1 em{font-family:'Cormorant';font-style:italic;font-weight:500;color:#d4a070;fo
 .rl{font-size:34px;font-weight:500;width:200px;flex:none}
 .rd{font-size:27px;font-weight:300;color:#9a8a82;line-height:1.3}
 .row.hi .rl{color:#d4a070}.row.hi .ring{background:linear-gradient(#ee8a4c,#cf6429);color:#0d0a09;border-color:transparent}
+/* mockup layout */
+.mk{position:relative;margin-top:50px;height:520px}
+.lap{position:absolute;left:10px;top:0;width:780px}
+.lap .scr{background:#1c1614;border:1px solid #2a2018;border-radius:22px 22px 0 0;padding:16px 16px 0}
+.lap .scr img{display:block;width:100%;height:410px;object-fit:cover;object-position:top center;border-radius:8px 8px 0 0}
+.lap .base{height:26px;margin:0 -50px;background:linear-gradient(#2a2018,#141010);border-radius:0 0 26px 26px;box-shadow:0 30px 70px rgba(0,0,0,.6)}
+.lap .base:after{content:'';display:block;width:150px;height:8px;margin:0 auto;background:#0d0a09;border-radius:0 0 8px 8px}
+.sec{position:absolute;right:0;top:180px;width:380px;border-radius:20px;overflow:hidden;border:1px solid #2a2018;box-shadow:0 30px 80px rgba(0,0,0,.7);background:#141010}
+.sec .sb{height:34px;background:#1c1614;display:flex;align-items:center;gap:9px;padding:0 16px}.sec .sb i{width:10px;height:10px;border-radius:50%;background:#3a2e28}
+.sec img{display:block;width:100%;height:270px;object-fit:cover;object-position:top center}
+.pal{margin-top:40px;margin-bottom:56px;display:flex;align-items:center;gap:18px}
+.pal .k{font-family:'Josefin';letter-spacing:6px;font-size:20px;color:#9a8a82;text-transform:uppercase;margin-right:10px}
+.pal b{width:44px;height:44px;border-radius:50%;border:1px solid #2a2018;display:block}
 '''
 def top(right=''):
     return f'<div class="top"><div class="brand">{MARK}<div class="word">NEXT<span>BYT</span></div></div>{right}</div>'
@@ -63,6 +76,12 @@ def page(p):
         mid=f'''<div class="dwrap"><div class="frame"><i class="a"></i><i class="b"></i><i class="c"></i><i class="d"></i><div class="dn">{p["day"]}</div><div class="dm">{p["month"]}</div></div>
 <div class="dside"><div class="tag">{p["tag"]}</div><div class="big">{p["side"]}</div></div></div>
 <h1 class="dh">{p["h1"]}</h1><div class="body dbody">{p["body"]}</div>'''
+    elif p['layout']=='mockup':
+        glow='<div class="glow" style="right:-480px;top:-420px"></div>'
+        sw=''.join(f'<b style="background:{c}"></b>' for c in p['palette'])
+        mid=f'''<div class="tag" style="margin-top:50px">{p["tag"]}</div><h1 style="margin-top:22px;{p.get("h1style","")}">{p["h1"]}</h1>
+<div class="mk"><div class="lap"><div class="scr"><img src="{p["img"]}"></div><div class="base"></div></div><div class="sec"><div class="sb"><i></i><i></i><i></i></div><img src="{p["img2"]}"></div></div>
+<div class="pal"><div class="k">{p.get("palabel","Palette")}</div>{sw}</div>'''
     elif p['layout']=='report':
         glow='<div class="glow" style="left:-460px;bottom:-520px"></div>'
         rows=''.join(f'<div class="row{" hi" if r[0]=="hi" else ""}"><div class="ring">{"&rarr;" if r[0]=="hi" else "&#10003;"}</div><div class="rl">{r[1]}</div><div class="rd">{r[2]}</div></div>' for r in p['rows'])
