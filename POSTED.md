@@ -26,6 +26,8 @@
 
 | 2026-12-24 | Project spotlight: SK Chem Solutions B2B website, "Built for buyers, not browsers" (real portfolio work) (Buffer DRAFT, awaiting approval) | Reel (10 s, reel_phones.html) | 2026/12/2026-12-24-skchem-phones.mp4 |
 | 2026-12-25 | Christmas Day: Malabar Hill resort website concept, "Designing for the art of escape" (portfolio concept) (Buffer DRAFT) | Image (single.py mockup layout) | 2026/12/2026-12-25-malabar-escape.png |
+| 2026-12-24 | Christmas Eve: "Something's wrapped for you" gift box opens into a NextByt Christmas website, thank-you message (replaces SK Chem draft, which stays unused) | Reel (14 s, reel_xmas_eve.html, xmas_music.py bells) | 2026/12/2026-12-24-christmas-eve-wrapped.mp4 |
+| 2026-12-25 | Christmas Day: "Our tree this year", a Christmas tree built from website buttons with a cursor star (replaces Malabar Hill draft, which stays unused) | Image | 2026/12/2026-12-25-christmas-tree.png |
 | 2026-12-28 | Five website fixes before January (footer year, Christmas banners, test enquiry, phone speed, Google hours) + free website check, DM "CHECK" (lead driver) (Buffer DRAFT) | Carousel (7, check slides) | 2026/12/2026-12-28-before-january-1..7.png |
 | 2026-12-29 | Sephora homepage redesign concept, "Redesigning a beauty giant" (self-initiated concept, not a client) (Buffer DRAFT) | Reel (10.5 s, reel_scroll_sephora.html) | 2026/12/2026-12-29-sephora-concept.mp4 |
 | 2026-12-30 | Website fix No. 02: your phone number can't be tapped (tap to call, email, Maps) (Buffer DRAFT) | Reel (10 s, reel_fix_02.html) | 2026/12/2026-12-30-website-fix-02.mp4 |

@@ -1,0 +1,81 @@
+<html><head><style>
+@font-face{font-family:'Cormorant';src:url(cormorant-garamond-latin-500-italic.woff2);font-style:italic;font-weight:500}
+@font-face{font-family:'Josefin';src:url(josefin-sans-latin-300-normal.woff2);font-weight:300}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;background:#0d0a09;color:#f5f0ea;font-family:'DM Sans';overflow:hidden;position:relative}
+#bg{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 62%,#3a1f12 0%,#1a100b 38%,#0d0a09 70%)}
+#burst{position:absolute;left:540px;top:1270px;width:1600px;height:1600px;margin:-800px 0 0 -800px;border-radius:50%;background:radial-gradient(circle,rgba(255,214,160,.85) 0%,rgba(240,164,110,.45) 14%,rgba(207,100,41,.15) 32%,rgba(0,0,0,0) 60%);opacity:0}
+canvas{position:absolute;inset:0}
+.tag{font-family:'Josefin';font-weight:300;letter-spacing:10px;font-size:32px;color:#f0a46e;text-transform:uppercase}
+.h{font-weight:500;font-size:116px;line-height:1.04;letter-spacing:-4px}
+em{font-family:'Cormorant';font-style:italic;font-weight:500;color:#d4a070;font-size:1.12em;letter-spacing:-1px}
+#t1,#t2{position:absolute;left:96px;right:96px;top:300px}
+#t1 .tag,#t2 .tag{margin-bottom:26px}
+#box{position:absolute;left:540px;top:1270px;width:0;height:0}
+#body{position:absolute;left:-230px;top:-150px;width:460px;height:380px;border-radius:18px;background:linear-gradient(160deg,#2b1c14,#160f0b);border:1.5px solid #5a4030;box-shadow:0 40px 90px rgba(0,0,0,.6)}
+#body:before{content:'';position:absolute;left:200px;top:0;width:60px;height:100%;background:linear-gradient(90deg,#b8551f,#ee8a4c,#b8551f)}
+#lid{position:absolute;left:-255px;top:-215px;width:510px;height:90px;border-radius:16px;background:linear-gradient(160deg,#3a2619,#1c130e);border:1.5px solid #6a4c38;transform-origin:50% 100%}
+#lid:before{content:'';position:absolute;left:225px;top:0;width:60px;height:100%;background:linear-gradient(90deg,#b8551f,#ee8a4c,#b8551f)}
+.bow{position:absolute;top:-78px;width:120px;height:80px;border:16px solid #e07a3f;border-radius:60px 60px 10px 60px}
+.bow.l{left:135px;transform:rotate(-18deg)}.bow.r{left:255px;transform:scaleX(-1) rotate(-18deg)}
+.knot{position:absolute;left:233px;top:-22px;width:44px;height:36px;border-radius:12px;background:#ee8a4c}
+#win{position:absolute;z-index:5;left:140px;top:820px;width:800px;height:620px;border-radius:26px;background:#f5f0ea;overflow:hidden;box-shadow:0 50px 120px rgba(240,164,110,.35);opacity:0;transform-origin:50% 100%}
+#win .bar{height:58px;background:#e9e1d6;display:flex;align-items:center;gap:12px;padding:0 24px}
+#win .bar i{width:15px;height:15px;border-radius:50%;background:#c9bcae}
+#win .bar .url{margin-left:20px;flex:1;height:30px;border-radius:15px;background:#fff;font-family:'Josefin';font-size:18px;letter-spacing:3px;color:#8a7a70;display:flex;align-items:center;padding-left:18px}
+#win .nav{display:flex;justify-content:space-between;align-items:center;padding:28px 44px 0;font-size:20px;color:#5a4a42}
+#win .nav b{font-family:'Josefin';font-weight:300;letter-spacing:6px;color:#1a120e;font-size:22px}
+#win .hero{padding:60px 44px 0;color:#1a120e}
+#win .hero .k{font-family:'Josefin';letter-spacing:6px;font-size:18px;color:#cf6429}
+#win .hero .hh{margin-top:16px;font-size:72px;font-weight:500;letter-spacing:-2.5px;line-height:1.02}
+#win .hero .hh em{color:#b8551f}
+#win .hero .btn{margin-top:34px;display:inline-flex;align-items:center;gap:14px;background:linear-gradient(#ee8a4c,#cf6429);border-radius:999px;padding:12px 12px 12px 30px;font-size:24px;font-weight:500;color:#0d0a09}
+#win .hero .btn s{text-decoration:none;width:42px;height:42px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center}
+#t3{position:absolute;left:96px;right:96px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center}
+.ln{overflow:hidden;padding:8px 0}.ln>span{display:inline-block}
+#t4{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+#t4 .word{font-family:'Josefin';font-weight:300;letter-spacing:14px;font-size:54px;color:#fff;margin-top:40px}#t4 .word span{color:#d4a070}
+#t4 .h{margin-top:70px;font-size:128px}
+#t4 .from{margin-top:24px;font-size:38px;font-weight:300;color:#b3a398}
+#t4 .url{margin-top:60px;background:linear-gradient(#ee8a4c,#cf6429);color:#0d0a09;border-radius:999px;padding:24px 58px;font-size:44px;font-weight:500;box-shadow:0 20px 60px rgba(207,100,41,.45)}
+</style></head><body>
+<div id="bg"></div><div id="burst"></div><canvas id="c" width="1080" height="1920"></canvas>
+<div id="t1"><div class="tag">Christmas Eve &middot; 24.12</div><div class="h">Something's<br><em>wrapped</em> for you.</div></div>
+<div id="t2"><div class="tag">Unwrapped</div><div class="h">Our year,<br>in one <em>gift.</em></div></div>
+<div id="win"><div class="bar"><i></i><i></i><i></i><div class="url">NEXTBYT.UK</div></div>
+<div class="nav"><b>NEXTBYT</b><span>Work &nbsp;&nbsp; Services &nbsp;&nbsp; Contact</span></div>
+<div class="hero"><div class="k">SEASON'S GREETINGS</div><div class="hh">Merry <em>Christmas</em><br>from our studio.</div><div class="btn">See you in 2027<s>&rarr;</s></div></div></div>
+<div id="box"><div id="body"></div><div id="lid"><div class="bow l"></div><div class="bow r"></div><div class="knot"></div></div></div>
+<div id="t3"><div class="ln"><span class="h" style="font-size:96px">Thank you for</span></div><div class="ln"><span class="h" style="font-size:96px">every brand, store</span></div><div class="ln"><span class="h" style="font-size:96px">and website</span></div><div class="ln"><span class="h" style="font-size:96px"><em>we built together.</em></span></div></div>
+<div id="t4"><div id="mk"><svg viewBox="0 0 100 100" width="180" height="180" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#eacca8"/><stop offset="50%" stop-color="#d4a070"/><stop offset="100%" stop-color="#a86030"/></linearGradient></defs><path d="M4 22 L4 4 L22 4" fill="none" stroke="url(#g)" stroke-width="2.2"/><path d="M78 4 L96 4 L96 22" fill="none" stroke="url(#g)" stroke-width="2.2"/><path d="M4 78 L4 96 L22 96" fill="none" stroke="url(#g)" stroke-width="2.2"/><path d="M78 96 L96 96 L96 78" fill="none" stroke="url(#g)" stroke-width="2.2"/><line x1="27" y1="21" x2="27" y2="79" stroke="url(#g)" stroke-width="10"/><line x1="73" y1="21" x2="73" y2="79" stroke="url(#g)" stroke-width="10"/><line x1="27" y1="21" x2="73" y2="79" stroke="url(#g)" stroke-width="10"/><rect x="42" y="42" width="12" height="12" fill="#0d0a09"/></svg></div><div class="word">NEXT<span>BYT</span></div><div class="h">Merry <em>Christmas.</em></div><div class="from">From all of us at NextByt, Nottingham</div><div class="url">nextbyt.uk</div></div>
+<script>
+const cl=x=>Math.max(0,Math.min(1,x)),oc=x=>1-Math.pow(1-x,3),ic=x=>x*x*x,io=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const ob=x=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+let s=7;const R=()=>{s=(s*16807)%2147483647;return s/2147483647};
+const P=[];for(let i=0;i<140;i++)P.push({x:R()*1080,y:R()*1920,r:1.5+R()*4.5,v:40+R()*90,ph:R()*6.28,a:.25+R()*.6});
+const cx=document.getElementById('c').getContext('2d');
+const $=id=>document.getElementById(id);
+const fade=(t,a,b,f=.4)=>cl((t-a)/f)*(1-cl((t-(b-f))/f));
+window.renderFrame=function(t){
+ cx.clearRect(0,0,1080,1920);
+ for(const p of P){const y=(p.y+p.v*t)%1960-20,x=p.x+Math.sin(t*.8+p.ph)*22;cx.beginPath();cx.arc(x,y,p.r,0,6.283);cx.fillStyle=`rgba(234,204,168,${p.a})`;cx.fill()}
+ // scene 1
+ $('t1').style.opacity=fade(t,0.1,3.2);$('t1').style.transform=`translateY(${(1-oc(cl(t/0.8)))*60}px)`;
+ const bob=Math.sin(t*2.2)*8, boxIn=ob(cl((t-0.2)/0.8));
+ const open=io(cl((t-2.6)/0.9));
+ $('box').style.transform=`translateY(${bob+(1-boxIn)*500}px)`;
+ $('lid').style.transform=`translate(${-open*420}px,${-open*520}px) rotate(${-open*38}deg)`;$('lid').style.opacity=1-cl((t-3.2)/0.4);
+ const boxOut=io(cl((t-3.4)/0.8));$('box').style.opacity=1-boxOut;$('box').style.transform+=` translateY(${boxOut*260}px) scale(${1-boxOut*0.25})`;
+ $('burst').style.opacity=cl((t-2.8)/0.5)*(1-cl((t-6.2)/0.6))*(0.75+0.25*Math.sin(t*3));
+ // window rises
+ const w=oc(cl((t-3.1)/0.9));$('win').style.opacity=cl((t-3.1)/0.3)*(1-cl((t-6.0)/0.5));
+ $('win').style.transform=`translateY(${(1-w)*380}px) scale(${0.35+0.65*w})`;
+ $('t2').style.opacity=fade(t,3.4,6.4);$('t2').style.transform=`translateY(${(1-oc(cl((t-3.4)/0.7)))*60}px)`;
+ // scene 3
+ [...document.querySelectorAll('#t3 .ln>span')].forEach((e,i)=>{const p=oc(cl((t-6.5-i*0.28)/0.6));const o=cl((t-9.6)/0.35);e.style.transform=`translateY(${(1-p)*110}%)`;e.style.opacity=1-o});
+ $('t3').style.opacity=t>=6.4&&t<10?1:0;
+ // scene 4
+ const a=t-9.9;$('t4').style.opacity=t>=9.9?1:0;
+ [...$('t4').children].forEach((e,i)=>{const q=i==0?ob(cl(a/0.7)):oc(cl((a-0.25-i*0.2)/0.6));e.style.opacity=cl(q*1.3);e.style.transform=i==0?`scale(${0.4+0.6*q}) rotate(${(1-q)*-25}deg)`:`translateY(${(1-q)*60}px)`});
+};
+</script></body></html>
