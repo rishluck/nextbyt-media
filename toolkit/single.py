@@ -1,6 +1,6 @@
 # Alternative single-image layouts (1080x1350) so weeks don't repeat build.py's list card.
 # Usage: python3 single.py file.json   (replace TOOLKIT_DIR first, as with build.py)
-# Layouts: "mockup" (headline + laptop mockup with an overlapping second screen and a palette row, for project or concept spotlights, see week4.json), "date" (big framed date + headline), "dm" (headline + DM chat mockup lead driver), "report" (headline + website check report card, see week3.json)
+# Layouts: "define" (dictionary entry: headword, pronunciation, numbered definitions, headline; see week5.json), "mockup" (headline + laptop mockup with an overlapping second screen and a palette row, for project or concept spotlights, see week4.json), "date" (big framed date + headline), "dm" (headline + DM chat mockup lead driver), "report" (headline + website check report card, see week3.json)
 import json, sys, asyncio, re
 from playwright.async_api import async_playwright
 D='TOOLKIT_DIR'
@@ -65,6 +65,16 @@ h1 em{font-family:'Cormorant';font-style:italic;font-weight:500;color:#d4a070;fo
 .pal{margin-top:40px;margin-bottom:56px;display:flex;align-items:center;gap:18px}
 .pal .k{font-family:'Josefin';letter-spacing:6px;font-size:20px;color:#9a8a82;text-transform:uppercase;margin-right:10px}
 .pal b{width:44px;height:44px;border-radius:50%;border:1px solid #2a2018;display:block}
+/* define layout (dictionary entry, for word-of-the-year or definition posts) */
+.dict{margin-top:84px}
+.hw{font-family:'Cormorant';font-style:italic;font-weight:500;font-size:230px;line-height:.9;color:#d4a070;letter-spacing:-4px}
+.pr{margin-top:26px;font-family:'Josefin';letter-spacing:6px;font-size:26px;color:#9a8a82}
+.pr b{font-weight:300;color:#f0a46e;margin-left:24px}
+.defs{margin-top:44px;padding-top:40px;border-top:1px solid #2a2018;display:flex;flex-direction:column;gap:26px}
+.df{display:flex;gap:28px;font-size:36px;font-weight:300;line-height:1.35;color:#cfc4ba}
+.df i{font-style:normal;font-family:'Cormorant';font-style:italic;color:#d4a070;font-size:42px;line-height:1.1;flex:none;width:34px}
+.df.hi{color:#f5f0ea}
+.dlh{margin-top:auto;margin-bottom:56px}
 '''
 def top(right=''):
     return f'<div class="top"><div class="brand">{MARK}<div class="word">NEXT<span>BYT</span></div></div>{right}</div>'
@@ -76,6 +86,11 @@ def page(p):
         mid=f'''<div class="dwrap"><div class="frame"><i class="a"></i><i class="b"></i><i class="c"></i><i class="d"></i><div class="dn">{p["day"]}</div><div class="dm">{p["month"]}</div></div>
 <div class="dside"><div class="tag">{p["tag"]}</div><div class="big">{p["side"]}</div></div></div>
 <h1 class="dh">{p["h1"]}</h1><div class="body dbody">{p["body"]}</div>'''
+    elif p['layout']=='define':
+        glow='<div class="glow" style="left:-520px;top:-300px"></div>'
+        defs=''.join(f'<div class="df{" hi" if d[0]=="hi" else ""}"><i>{i}.</i><div>{d[1]}</div></div>' for i,d in enumerate(p['defs'],1))
+        mid=f'''<div class="dict"><div class="tag">{p["tag"]}</div><div class="hw" style="margin-top:40px">{p["word"]}</div><div class="pr">{p["pron"]}<b>{p["pos"]}</b></div>
+<div class="defs">{defs}</div></div><h1 class="dlh" style="font-size:84px">{p["h1"]}</h1>'''
     elif p['layout']=='mockup':
         glow='<div class="glow" style="right:-480px;top:-420px"></div>'
         sw=''.join(f'<b style="background:{c}"></b>' for c in p['palette'])

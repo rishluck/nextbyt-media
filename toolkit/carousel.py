@@ -35,7 +35,19 @@ h2{margin-top:22px;font-weight:500;font-size:78px;line-height:1.05;letter-spacin
 .shot .sb{height:40px;flex:none;background:#1c1614;display:flex;align-items:center;gap:10px;padding:0 20px}.shot .sb i{width:12px;height:12px;border-radius:50%;background:#3a2e28}
 .shot img{width:100%;flex:1;min-height:0;object-fit:cover;object-position:top center;display:block}
 .pj{display:flex;flex-direction:column;flex:1;min-height:0;margin-top:56px}
-.pj h2{font-size:70px}.pj .fx{font-size:32px;margin-top:22px}'''
+.pj h2{font-size:70px}.pj .fx{font-size:32px;margin-top:22px}
+.rail{display:flex;align-items:flex-start;justify-content:space-between;position:relative;margin-top:8px;padding:0 30px}
+.rail:before{content:'';position:absolute;left:53px;right:53px;top:22px;height:2px;background:#2a2018}
+.rail .st{position:relative;display:flex;flex-direction:column;align-items:center;gap:16px;width:46px}
+.rail .dot{width:46px;height:46px;border-radius:50%;background:#141010;border:2px solid #3a2e28;display:flex;align-items:center;justify-content:center;font-size:20px;color:#5a4a42}
+.rail .st.done .dot{border-color:#cf6429;color:#d4a070}
+.rail .st.on .dot{background:linear-gradient(#ee8a4c,#cf6429);border-color:transparent;color:#0d0a09;box-shadow:0 0 0 10px rgba(207,100,41,.15)}
+.rail .lb{font-family:'Josefin';letter-spacing:4px;font-size:19px;text-transform:uppercase;color:#5a4a42;white-space:nowrap}
+.rail .st.on .lb{color:#f0a46e}
+.sn{font-family:'Cormorant';font-style:italic;font-weight:500;font-size:64px;color:#d4a070;line-height:1}
+.get{margin-top:48px;border:1px solid #2a2018;background:#141010;border-radius:28px;padding:30px 36px;display:flex;gap:26px;align-items:center}
+.get .k{flex:none;font-family:'Josefin';letter-spacing:5px;font-size:20px;text-transform:uppercase;color:#0d0a09;background:linear-gradient(#ee8a4c,#cf6429);border-radius:999px;padding:12px 22px}
+.get .v{font-size:31px;font-weight:300;line-height:1.35;color:#f5f0ea}'''
 def slide(s,i,n):
     top=f'<div class="top"><div class="brand">{MARK}<div class="word">NEXT<span>BYT</span></div></div><div class="num">{i:02d} / {n:02d}</div></div>'
     if s['kind']=='cover':
@@ -46,6 +58,11 @@ def slide(s,i,n):
         foot='<div class="foot"><div class="swipe">Swipe &rarr;</div><div class="url">NEXTBYT.UK</div></div>'
     elif s['kind']=='check':
         mid=f'<div class="mid"><div class="cn">{s["n"]}</div><div class="cl"><span class="box">{s.get("mark","&#10003;")}</span>{s.get("label","Check")}</div><h2>{s["h2"]}</h2><div class="fx">{s["fx"]}</div></div>'
+        foot='<div class="foot"><div class="swipe">Swipe &rarr;</div><div class="url">NEXTBYT.UK</div></div>'
+    elif s['kind']=='step':
+        names=s['steps']; k=s['i']
+        rail=''.join(f'<div class="st{" on" if j==k else (" done" if j<k else "")}"><div class="dot">{"&#10003;" if j<k else j+1}</div><div class="lb">{nm}</div></div>' for j,nm in enumerate(names))
+        mid=f'<div class="rail" style="margin-top:90px">{rail}</div><div class="mid"><div class="sn">Step {k+1:02d}</div><h2>{s["h2"]}</h2><div class="fx">{s["fx"]}</div><div class="get"><div class="k">You get</div><div class="v">{s["get"]}</div></div></div>'
         foot='<div class="foot"><div class="swipe">Swipe &rarr;</div><div class="url">NEXTBYT.UK</div></div>'
     elif s['kind']=='project':
         mid=f'<div class="pj"><div class="tag">{s["tag"]}</div><h2>{s["h2"]}</h2><div class="fx">{s["fx"]}</div><div class="shot"><div class="sb"><i></i><i></i><i></i></div><img src="{s["img"]}" style="object-position:{s.get("pos","top center")}"></div></div>'
