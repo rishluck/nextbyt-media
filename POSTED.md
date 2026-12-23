@@ -33,3 +33,8 @@
 | 2026-12-30 | Website fix No. 02: your phone number can't be tapped (tap to call, email, Maps) (Buffer DRAFT) | Reel (10 s, reel_fix_02.html) | 2026/12/2026-12-30-website-fix-02.mp4 |
 
 Unused (built 2 Dec, replaced by portfolio posts, free for a later week): hire-questions carousel (2026/12/2026-12-11-hire-questions-*.png), Fernwood florist glow-up reel (2026/12/2026-12-14-florist-glow-up.mp4) (Website fix No. 01 now used on 23 Dec).
+| 2026-12-31 | New Year's Eve: "Leave it in 2026" (2024 footer date, handshake stock photos, unchecked form, "coming soon" pages), bring a website that brings in enquiries into 2027 | Reel (13.5 s, reel_leave.html) | 2026/12/2026-12-31-leave-it-in-2026.mp4 |
+| 2027-01-01 | New Year's Day: "human", Cambridge Dictionary 2026 word of the year; free website check done by a person, DM "CHECK" (lead driver) | Image (single.py define layout) | 2027/01/2027-01-01-human.png |
+| 2027-01-04 | From first chat to launch: our 5-step website process (chat, plan, design, build, launch), Starter £399 / Growth £899 | Carousel (7, step slides) | 2027/01/2027-01-04-chat-to-launch-1..7.png |
+| 2027-01-05 | Ella Ridge Tea design concept, "A tea brand, built in tiles": bento grid zoom then phone scroll (NextByt concept, demo price tile replaced) | Reel (14 s, reel_bento.html) | 2027/01/2027-01-05-ella-ridge-bento.mp4 |
+| 2027-01-06 | Website fix No. 03: your homepage never says where you are (town in headline, areas covered, address in footer) | Reel (10 s, reel_fix_03.html) | 2027/01/2027-01-06-website-fix-03.mp4 |
