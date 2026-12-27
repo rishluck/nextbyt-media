@@ -1,0 +1,96 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:DMS;src:url(node_modules/@fontsource/dm-sans/files/dm-sans-latin-300-normal.woff2);font-weight:300}
+@font-face{font-family:DMS;src:url(node_modules/@fontsource/dm-sans/files/dm-sans-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:DMS;src:url(node_modules/@fontsource/dm-sans/files/dm-sans-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:CG;src:url(node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-500-italic.woff2);font-style:italic;font-weight:500}
+@font-face{font-family:JS;src:url(node_modules/@fontsource/josefin-sans/files/josefin-sans-latin-300-normal.woff2);font-weight:300}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:#0d0a09;color:#f5f0ea;font-family:DMS,sans-serif;position:relative}
+#glow{position:absolute;inset:-200px;background:radial-gradient(55% 35% at 70% 40%,rgba(207,100,41,.42),transparent 70%),radial-gradient(40% 30% at 15% 85%,rgba(238,138,76,.16),transparent 70%)}
+.abs{position:absolute;left:0;right:0}
+.h{font-weight:500;letter-spacing:-.05em;line-height:.95;padding:0 90px}
+.h span{display:inline-block}
+em{font-family:CG;font-style:italic;font-weight:500;color:#eacca8;letter-spacing:-.02em}
+#s1{top:700px;font-size:150px}
+#s1 em{font-size:172px}
+#idea{left:90px;right:90px;top:300px;border-radius:40px;padding:14px;background:rgba(20,8,4,.7);border:2px solid rgba(240,164,110,.55);display:flex;align-items:center;gap:14px;box-shadow:0 0 0 8px rgba(207,100,41,.16)}
+#txt{flex:1;font-size:40px;line-height:1.3;padding:20px 22px;min-height:124px;display:flex;align-items:center}
+#cur{display:inline-block;width:3px;height:44px;background:#f0a46e;margin-left:4px;vertical-align:middle}
+#btn{height:96px;padding:0 36px;border-radius:30px;background:linear-gradient(180deg,#ee8a4c,#cf6429);font-size:34px;font-weight:500;display:grid;place-items:center;white-space:nowrap;box-shadow:0 14px 40px -8px rgba(207,100,41,.8)}
+#phone{left:340px;top:560px;width:400px;height:844px;border-radius:64px;padding:14px;background:linear-gradient(145deg,#2a1d16,#0b0807);border:2px solid rgba(255,210,180,.2);box-shadow:0 80px 160px -50px #000}
+#scr{height:100%;border-radius:52px;overflow:hidden;background:#fbf7f2;color:#1b1512;position:relative;display:flex;flex-direction:column}
+#notch{position:absolute;top:12px;left:50%;margin-left:-62px;width:124px;height:34px;border-radius:20px;background:#0b0807}
+#pn{padding:66px 26px 18px;font-size:20px;font-weight:600;display:flex;justify-content:space-between}
+#hero{margin:0 16px;border-radius:28px;padding:34px 26px;color:#fff;background:#d8cfc6}
+#hero small{font-size:14px;letter-spacing:.2em;text-transform:uppercase;opacity:.85}
+#hero b{display:block;font-size:40px;line-height:1.02;letter-spacing:-.03em;margin:10px 0 22px;font-weight:500;min-height:82px}
+#hero i{font-style:normal;display:inline-block;font-size:19px;font-weight:600;padding:14px 22px;border-radius:99px;background:#fff;color:#1f1a17}
+.sec{margin:14px 16px 0;border-radius:20px;background:#fff;border:2px solid #eee3d9;padding:20px 22px;font-size:20px;font-weight:600;display:flex;justify-content:space-between;align-items:center}
+.sec u{width:42%;height:10px;border-radius:9px;background:#efe6dd}
+#mf{margin-top:auto;padding:16px 22px 30px;display:flex;gap:10px}#mf b{flex:1;height:52px;border-radius:16px;background:#f1e9e1;font-size:16px;display:grid;place-items:center;color:#6b5a50}
+#live{position:absolute;top:-22px;right:-30px;font-size:20px;padding:10px 18px;border-radius:99px;background:#0d0a09;border:1px solid rgba(255,236,220,.18);color:#d4a070}
+#live:before{content:"";display:inline-block;width:12px;height:12px;border-radius:50%;background:#4ade80;margin-right:10px}
+#s3{top:720px;font-size:150px}#s3 em{font-size:160px}
+#s4{top:620px;text-align:center}
+#price{font-size:300px;font-weight:500;letter-spacing:-.07em;line-height:1}
+#per{font-size:60px;color:#9a8a82;margin-top:10px}
+#pts{font-size:46px;margin-top:70px;line-height:1.6}
+#pts span{display:block}
+#pts span:before{content:"";display:inline-block;width:14px;height:14px;border-radius:50%;background:#ee8a4c;margin-right:22px;vertical-align:middle}
+#s5{top:560px;text-align:center}
+#lock{display:flex;justify-content:center;align-items:center;gap:34px}
+#word{font-family:JS;font-weight:300;font-size:64px;letter-spacing:22px}#word b{font-weight:300;color:#d4a070}
+#s5 h2{font-size:104px;font-weight:500;letter-spacing:-.05em;margin-top:110px;line-height:1}
+#url{display:inline-block;margin-top:80px;padding:34px 56px;border-radius:99px;background:linear-gradient(180deg,#ee8a4c,#cf6429);font-size:50px;font-weight:500;box-shadow:0 20px 60px -10px rgba(207,100,41,.8)}
+</style></head><body><div id="glow"></div>
+<div id="s1" class="abs h"><span>Describe</span> <span>your</span><br><span><em>business.</em></span></div>
+<div id="idea" class="abs"><div id="txt"><span id="tt"></span><span id="cur"></span></div><div id="btn">Build it →</div></div>
+<div id="phone" class="abs"><span id="live">Live preview</span><div id="scr"><div id="notch"></div><div id="pn"><span id="pname">Your business</span><span>☰</span></div>
+<div id="hero"><small id="kind">Your idea</small><b id="ph">…</b><i id="cta">Get in touch</i></div>
+<div class="sec">Prices<u></u></div><div class="sec">Gallery<u></u></div><div class="sec">Reviews<u></u></div><div id="mf"><b>Call</b><b>WhatsApp</b><b>Map</b></div></div></div>
+<div id="s3" class="abs h"><span>We build it</span><br><span><em>in 48 hours.</em></span></div>
+<div id="s4" class="abs"><div id="price">£14.99</div><div id="per">a month</div><div id="pts"><span>Hosting included</span><span>Free preview first</span></div></div>
+<div id="s5" class="abs"><div id="lock"><svg viewBox="0 0 100 100" width="130" height="130"><defs><linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#eacca8"/><stop offset="50%" stop-color="#d4a070"/><stop offset="100%" stop-color="#a86030"/></linearGradient></defs><path d="M4 22 L4 4 L22 4" fill="none" stroke="url(#g)" stroke-width="2.2"/><path d="M78 4 L96 4 L96 22" fill="none" stroke="url(#g)" stroke-width="2.2"/><path d="M4 78 L4 96 L22 96" fill="none" stroke="url(#g)" stroke-width="2.2"/><path d="M78 96 L96 96 L96 78" fill="none" stroke="url(#g)" stroke-width="2.2"/><line x1="27" y1="21" x2="27" y2="79" stroke="url(#g)" stroke-width="10"/><line x1="73" y1="21" x2="73" y2="79" stroke="url(#g)" stroke-width="10"/><line x1="27" y1="21" x2="73" y2="79" stroke="url(#g)" stroke-width="10"/><rect x="42" y="42" width="12" height="12" fill="#0d0a09"/></svg><div id="word">NEXT<b>BYT</b></div></div>
+<h2>Your website,<br><em>without the wait.</em></h2><div id="url">nextbyt.uk/quick-site</div></div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const oc=x=>1-Math.pow(1-x,3), ic=x=>x*x*x;
+const ob=x=>{const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const p=(t,a,d)=>cl((t-a)/d);
+function show(el,t,inA,outA,dy=60,dur=.6){const i=oc(p(t,inA,dur)),o=ic(p(t,outA,.45));el.style.opacity=i*(1-o);el.style.transform=`translateY(${(1-i)*dy-o*80}px)`;}
+const TXT='A barber shop called Fade Room';
+window.renderFrame=function(t){
+ // s1 words staggered
+ const s1=$('s1');[...s1.querySelectorAll('span')].forEach((s,k)=>{const i=oc(p(t,.1+k*.22,.55));s.style.opacity=i;s.style.transform=`translateY(${(1-i)*90}px)`});
+ const o1=ic(p(t,2.05,.35));s1.style.opacity=1-o1;s1.style.transform=`translateY(${-o1*80}px)`;
+ // idea + phone
+ show($('idea'),t,2.2,6.3,50);show($('phone'),t,2.4,6.3,140,.8);
+ const n=Math.round(cl((t-2.6)/1.9)*TXT.length);$('tt').textContent=TXT.slice(0,n);
+ $('cur').style.opacity=(n<TXT.length||Math.floor(t*2.5)%2)?1:0;
+ const typed=TXT.slice(0,n);
+ const hasB=/barber/.test(typed), hasName=n>=TXT.length-1;
+ $('pname').textContent=hasName?'Fade Room':'Your business';
+ $('kind').textContent=hasB?'Beauty & grooming':'Your idea';
+ $('cta').textContent=hasB?'Book now':'Get in touch';
+ const hc=oc(p(t,3.4,.6));$('hero').style.background=`rgb(${216-185*hc},${207-181*hc},${198-175*hc})`;
+ $('ph').textContent=hasName?'Fade Room, online.':(hasB?'Barber shop':'…');
+ document.querySelectorAll('.sec').forEach((s,k)=>{const i=ob(p(t,4.5+k*.18,.5));s.style.opacity=cl(i);s.style.transform=`translateY(${(1-i)*30}px) scale(${.9+.1*i})`});
+ const lv=oc(p(t,4.3,.4));$('live').style.opacity=lv;$('live').style.transform=`scale(${.6+.4*ob(p(t,4.3,.5))})`;
+ $('mf').style.opacity=oc(p(t,5.1,.5));
+ // s3
+ const s3=$('s3');[...s3.querySelectorAll('span')].forEach((s,k)=>{const i=oc(p(t,6.8+k*.3,.6));s.style.opacity=i;s.style.transform=`translateY(${(1-i)*90}px)`});
+ const o3=ic(p(t,8.75,.35));s3.style.opacity=1-o3;s3.style.transform=`translateY(${-o3*80}px)`;
+ // s4
+ const s4=$('s4');const pi=ob(p(t,9.1,.6));$('price').style.transform=`scale(${.6+.4*pi})`;$('price').style.opacity=cl(p(t,9.1,.3));
+ $('per').style.opacity=oc(p(t,10.3,.4));
+ [...$('pts').children].forEach((s,k)=>{const i=oc(p(t,[11.5,12.9][k],.5));s.style.opacity=i;s.style.transform=`translateX(${(1-i)*-60}px)`});
+ const o4=ic(p(t,13.9,.35));s4.style.opacity=1-o4;s4.style.transform=`translateY(${-o4*80}px)`;
+ // s5
+ show($('lock'),t,14.1,99,40,.7);show($('s5').querySelector('h2'),t,14.3,99,60,.7);
+ const u=ob(p(t,17.0,.6));$('url').style.opacity=cl(p(t,17.0,.3));$('url').style.transform=`scale(${.7+.3*u})`;
+ // glow drift
+ $('glow').style.transform=`translate(${Math.sin(t*.5)*30}px,${Math.cos(t*.4)*40}px) scale(${1.05+.05*Math.sin(t*.7)})`;
+};
+renderFrame(0);
+</script></body></html>
