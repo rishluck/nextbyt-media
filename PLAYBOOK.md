@@ -52,6 +52,13 @@ Rotate through all of these, one or two a week, most recent first not repeated (
 - NextByt design concepts made in Claude chats (her artifacts, render with Playwright from Artifact read, label as "Design concept by NextByt"): Northline Freight (https://claude.ai/artifact/CkSbedg4To9sncz39k7A2W, used 16 Dec), Ella Ridge Tea (https://claude.ai/artifact/MumD7Bz6fp3PDacqbqj9Nq), Cargo Service Web Design canvas (https://claude.ai/artifact/K2pycWXESDq9o3xmSjH4Zw).
 - Jim Steel Garage website example (https://claude.ai/artifact/YYeDEXzyxHxeSjaL5VqkNW): ask Rishitha before posting, it may be a real business.
 
+## Image sources (Rishitha, 27 Dec 2026)
+Use real imagery to make posts richer, in this order:
+1. Free stock photos from Unsplash first (images.unsplash.com is reachable from the shell). Find photos with WebSearch/WebFetch on unsplash.com, download https://images.unsplash.com/photo-<id>?w=1600&q=80, then grade them warm and dark (copper and gold, deep black overlay) so they match the brand. Free Unsplash licence: no credit needed, but never use photos of recognisable people as endorsements, and never imply a stock photo is client work. Pexels and Freepik are not reachable from the shell; only use them if Rishitha sends the files.
+2. Higgsfield AI image generation (connector "Higgsfield", generate_image with model "auto") for images stock cannot give: branded mockups, festive or seasonal scenes, product-style hero shots. Credits are LIMITED (about 9.7 credits on 27 Dec 2026, roughly 0.75 per image, so about 12 images). Rules: estimate_image_cost first, count 1 only, at most 2 AI images a week, never video generation (too expensive), never spend if the balance is under 2 credits, and report credits used in the weekly summary. Higgsfield result URLs cannot be downloaded from this shell; composite text in the Higgsfield sandbox (sandbox_exec) and upload the final file there, or use the result URL directly in Buffer if no overlay is needed.
+3. Blender on Rishitha's computer (remote-devices Blender tools) for 3D renders, only when her computer is connected. If the tools do not answer, skip it; never block a week on it.
+Keep every post on brand: black ground, copper and gold, one DM Sans headline with a gold Cormorant accent word.
+
 ## Rules
 - Never name a client or show client work that isn't on nextbyt.uk without Rishitha's yes. Never quote prices other than Starter £399 and Growth £899 (Enterprise custom). Never invent offers, discounts or free services.
 - Follow the brand guide (Projects doc claude/nextbyt-brand-guide.md): black #0d0a09 ground, one DM Sans headline with one gold Cormorant italic accent word, copper pill CTA, NEXTBYT wordmark top left.
