@@ -1,0 +1,67 @@
+<html><head><style>@font-face{font-family:'Cormorant';src:url(cormorant-garamond-latin-500-italic.woff2);font-style:italic;font-weight:500}
+@font-face{font-family:'Josefin';src:url(josefin-sans-latin-300-normal.woff2);font-weight:300}
+/* (bento note kept from source) */ /* Zoom-out reveal reel (the 'crop then zoom out' Reels trend): starts tight on one detail of a full-page shot, pulls out to the whole page in a browser frame, then scrolls with numbered captions. Set IMG (any full-page jpg, shown 900 wide), IH (its height at 900 wide), FOCUS (detail point in displayed px), STOPS and labels. 13 s. */ /* Bento zoom reel: desktop full-page shot in a browser frame, camera zooms tile by tile (edit FOCUS regions in image px and LABELS),
+   then a phone mockup scrolls the mobile shot. Put the images in place of DESKTOP_FULLPAGE.jpg (1440 wide) and MOBILE_FULLPAGE.jpg (any width). 14 s. */
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;background:#0d0a09;color:#f5f0ea;font-family:'DM Sans';overflow:hidden;position:relative}
+#glow{position:absolute;width:1400px;height:1400px;border-radius:50%;background:radial-gradient(circle,rgba(207,100,41,.24),rgba(207,100,41,0) 62%);left:-160px;top:500px}
+.scene{position:absolute;inset:0;opacity:0}
+em{font-family:'Cormorant';font-style:italic;font-weight:500;color:#d4a070;font-size:1.12em;letter-spacing:-2px}
+.tag{font-family:'Josefin';font-weight:300;letter-spacing:10px;font-size:32px;color:#f0a46e;text-transform:uppercase}
+#hd{position:absolute;left:0;right:0;top:0;padding:150px 90px 60px;z-index:5;background:linear-gradient(#0d0a09 70%,rgba(13,10,9,0))}
+#hd h1{margin-top:26px;font-weight:500;font-size:118px;line-height:1.02;letter-spacing:-4px}
+#h1a,#h1b{position:absolute;left:90px;right:90px;top:200px}
+#br{position:absolute;left:90px;width:900px;top:600px;height:1000px;border-radius:26px;overflow:hidden;border:1px solid #2a2018;background:#111;box-shadow:0 40px 100px rgba(0,0,0,.6)}
+#br .sb{height:44px;background:#1c1614;display:flex;align-items:center;gap:12px;padding:0 22px;position:relative;z-index:2}#br .sb i{width:13px;height:13px;border-radius:50%;background:#3a2e28}
+#br .sb span{margin-left:18px;font-size:20px;color:#7a6a62;letter-spacing:1px}
+#vp{position:absolute;left:0;top:44px;width:900px;height:956px;overflow:hidden}
+#im{position:absolute;left:0;top:0;width:900px}
+#cap{position:absolute;left:90px;right:90px;top:1680px;display:flex;align-items:center;gap:34px}
+#cn{font-family:'Cormorant';font-style:italic;font-weight:500;font-size:96px;color:#d4a070;line-height:1;width:120px}
+#cl{font-size:52px;font-weight:500;letter-spacing:-1.5px}
+.endc{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 90px}
+.endc h2{font-weight:500;font-size:112px;line-height:1.05;letter-spacing:-4px;margin-top:70px}
+.word{font-family:'Josefin';font-weight:300;letter-spacing:14px;font-size:56px;color:#fff;margin-top:40px}.word span{color:#d4a070}
+.url{margin-top:70px;background:linear-gradient(#ee8a4c,#cf6429);color:#0d0a09;border-radius:999px;padding:26px 60px;font-size:48px;font-weight:500;box-shadow:0 20px 60px rgba(207,100,41,.4)}
+.sub{margin-top:40px;font-size:36px;font-weight:300;color:#9a8a82}
+</style></head><body><div id="glow"></div>
+<div class="scene" id="s1" style="opacity:1">
+<div id="br"><div class="sb"><i></i><i></i><i></i><span>nexcon concept</span></div><div id="vp"><img id="im" src="IMG.jpg"></div></div>
+<div id="hd"><div class="tag" id="tg">Look closer</div><div style="height:270px;position:relative">
+<h1 id="h1a" style="top:0;left:0;right:0"><span style="display:block">One small</span><span style="display:block"><em>detail...</em></span></h1>
+<h1 id="h1b" style="top:0;left:0;right:0;opacity:0"><span style="display:block">Zoom out. It's a</span><span style="display:block">whole <em>website.</em></span></h1></div></div>
+<div id="cap"><div id="cn">01</div><div id="cl">A hero that commands respect</div></div>
+</div>
+<div class="scene endc" id="s5"><div><svg viewBox="0 0 100 100" width="200" height="200" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#eacca8"/><stop offset="50%" stop-color="#d4a070"/><stop offset="100%" stop-color="#a86030"/></linearGradient></defs><path d="M4 22 L4 4 L22 4" fill="none" stroke="url(#g)" stroke-width="2.2"/><path d="M78 4 L96 4 L96 22" fill="none" stroke="url(#g)" stroke-width="2.2"/><path d="M4 78 L4 96 L22 96" fill="none" stroke="url(#g)" stroke-width="2.2"/><path d="M78 96 L96 96 L96 78" fill="none" stroke="url(#g)" stroke-width="2.2"/><line x1="27" y1="21" x2="27" y2="79" stroke="url(#g)" stroke-width="10"/><line x1="73" y1="21" x2="73" y2="79" stroke="url(#g)" stroke-width="10"/><line x1="27" y1="21" x2="73" y2="79" stroke="url(#g)" stroke-width="10"/><rect x="42" y="42" width="12" height="12" fill="#0d0a09"/></svg></div><h2>Design concept by <em>NextByt.</em></h2><div class="word">NEXT<span>BYT</span></div><div class="url">nextbyt.uk</div><div class="sub">Websites, Shopify and brands. Nottingham.</div></div>
+<script>const cl=x=>Math.max(0,Math.min(1,x));const oc=x=>1-Math.pow(1-x,3);const io=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const ob=x=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const IH=3113, VH=956, FOCUS=[640,250], S0=3.2;
+const STOPS=[[3.6,0,'01','A hero that commands respect'],[5.4,1080,'02','Services, sorted by sector'],[7.0,1560,'03','Projects that prove it'],[8.6,2157,'04','An enquiry form that qualifies']];
+function show(id,a,b,t){const el=document.getElementById(id);const v=t>=a&&t<b;el.style.opacity=v?Math.min(cl((t-a)/0.25),1-cl((t-(b-0.3))/0.3)):0;return v}
+function up(el,p,d=80){el.style.transform=`translateY(${(1-p)*d}px)`;el.style.opacity=p}
+function endcard(id,a,t){const el=document.getElementById(id);[...el.children].forEach((c,i)=>{const q=i==0?ob(cl((t-a)/0.6)):oc(cl((t-a-0.25-i*0.18)/0.5));
+ if(i==0){c.style.transform=`scale(${0.4+0.6*q}) rotate(${(1-q)*-20}deg)`;c.style.opacity=cl(q*1.2)} else up(c,q,60)})}
+window.renderFrame=function(t){
+ document.getElementById('glow').style.transform=`translate(${Math.sin(t*.5)*80}px,${Math.cos(t*.4)*120}px)`;
+ const s1=document.getElementById('s1');s1.style.opacity=t<10.4?1-cl((t-10.1)/0.3):0;
+ const z=io(cl((t-1.6)/2.0)); const S=S0+(1-S0)*z;
+ const br=document.getElementById('br');
+ // zoom about FOCUS (in #br px, below the 44px bar), moving the focus to screen centre at the start
+ const fx=FOCUS[0], fy=FOCUS[1]+44; const cx=540-90, cy=1000-600;
+ const tx=(cx-fx)*(1-z), ty=(cy-fy)*(1-z);
+ br.style.transformOrigin=`${fx}px ${fy}px`; br.style.transform=`translate(${tx}px,${ty}px) scale(${S})`;
+ br.style.borderRadius=(26/S)+'px';
+ // scroll
+ let y=0; for(let i=1;i<STOPS.length;i++){const p=io(cl((t-(STOPS[i][0]-1.0))/0.8)); y+= (STOPS[i][1]-STOPS[i-1][1])*p;}
+ document.getElementById('im').style.transform=`translateY(${-y}px)`;
+ // header swap
+ const sw=cl((t-2.6)/0.4); document.getElementById('h1a').style.opacity=1-sw; up(document.getElementById('h1b'),oc(cl((t-2.8)/0.5)),40);
+ document.getElementById('tg').textContent=t<2.8?'Look closer':'Website design concept';
+ // captions
+ let k=0; for(let i=0;i<STOPS.length;i++) if(t>=STOPS[i][0]) k=i;
+ const cap=document.getElementById('cap'); const ca=STOPS[k][0]; const q=oc(cl((t-(ca-0.2))/0.35))*(t<3.6?0:1);
+ document.getElementById('cn').textContent=STOPS[k][2]; document.getElementById('cl').textContent=STOPS[k][3];
+ const out=(k<STOPS.length-1)?cl((t-(STOPS[k+1][0]-1.2))/0.25):0; up(cap,q*(1-out),30);
+ if(show('s5',10.4,99,t)) endcard('s5',10.4,t);
+};
+</script></body></html>

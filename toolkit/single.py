@@ -1,6 +1,6 @@
 # Alternative single-image layouts (1080x1350) so weeks don't repeat build.py's list card.
 # Usage: python3 single.py file.json   (replace TOOLKIT_DIR first, as with build.py)
-# Layouts: "define" (dictionary entry: headword, pronunciation, numbered definitions, headline; see week5.json), "mockup" (headline + laptop mockup with an overlapping second screen and a palette row, for project or concept spotlights, see week4.json), "date" (big framed date + headline), "dm" (headline + DM chat mockup lead driver), "report" (headline + website check report card, see week3.json)
+# Layouts: "photo" (full-bleed Unsplash photo graded warm and dark on the top half, DM bubble sticker, headline + body below; see week6.json), "define" (dictionary entry: headword, pronunciation, numbered definitions, headline; see week5.json), "mockup" (headline + laptop mockup with an overlapping second screen and a palette row, for project or concept spotlights, see week4.json), "date" (big framed date + headline), "dm" (headline + DM chat mockup lead driver), "report" (headline + website check report card, see week3.json)
 import json, sys, asyncio, re
 from playwright.async_api import async_playwright
 D='TOOLKIT_DIR'
@@ -65,6 +65,16 @@ h1 em{font-family:'Cormorant';font-style:italic;font-weight:500;color:#d4a070;fo
 .pal{margin-top:40px;margin-bottom:56px;display:flex;align-items:center;gap:18px}
 .pal .k{font-family:'Josefin';letter-spacing:6px;font-size:20px;color:#9a8a82;text-transform:uppercase;margin-right:10px}
 .pal b{width:44px;height:44px;border-radius:50%;border:1px solid #2a2018;display:block}
+/* photo layout (graded stock photo top, headline below) */
+.ph0{position:absolute;left:0;top:0;width:1080px;height:800px;overflow:hidden}
+.ph0 img{width:100%;height:100%;object-fit:cover;filter:grayscale(.55) sepia(.55) saturate(1.3) brightness(.62) contrast(1.08)}
+.ph0:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,10,9,.72) 0%,rgba(13,10,9,.05) 26%,rgba(207,100,41,.10) 55%,rgba(13,10,9,1) 100%)}
+.bub{position:absolute;right:0;top:290px;display:flex;flex-direction:column;align-items:flex-end;gap:14px;z-index:2}
+.bub .m{background:linear-gradient(#ee8a4c,#cf6429);color:#0d0a09;border-radius:34px 34px 8px 34px;padding:22px 38px;font-size:40px;font-weight:500;letter-spacing:2px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.bub .m2{background:#1c1614;border:1px solid #3a2e28;color:#f5f0ea;border-radius:34px 34px 34px 8px;padding:20px 32px;font-size:28px;font-weight:300;align-self:flex-start;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.bub .s{font-family:'Josefin';letter-spacing:4px;font-size:18px;color:#cfc4ba;text-transform:uppercase}
+.wrap .ptxt{margin-top:auto;margin-bottom:56px}
+.wrap.pw{position:absolute}
 /* define layout (dictionary entry, for word-of-the-year or definition posts) */
 .dict{margin-top:84px}
 .hw{font-family:'Cormorant';font-style:italic;font-weight:500;font-size:230px;line-height:.9;color:#d4a070;letter-spacing:-4px}
@@ -86,6 +96,13 @@ def page(p):
         mid=f'''<div class="dwrap"><div class="frame"><i class="a"></i><i class="b"></i><i class="c"></i><i class="d"></i><div class="dn">{p["day"]}</div><div class="dm">{p["month"]}</div></div>
 <div class="dside"><div class="tag">{p["tag"]}</div><div class="big">{p["side"]}</div></div></div>
 <h1 class="dh">{p["h1"]}</h1><div class="body dbody">{p["body"]}</div>'''
+    elif p['layout']=='photo':
+        glow='<div class="ph0"><img src="'+p['img']+'" style="object-position:'+p.get('pos','center')+'"></div><div class="glow" style="right:-560px;bottom:-640px"></div>'
+        b=p.get('bubbles',[])
+        bub=('<div class="bub">'+''.join('<div class="'+c+'">'+t+'</div>' for c,t in b)+'</div>') if b else ''
+        mid=bub+'<div class="ptxt"><div class="tag">'+p['tag']+'</div><h1 style="margin-top:24px;'+p.get('h1style','')+'">'+p['h1']+'</h1><div class="body" style="margin-top:30px;max-width:860px">'+p['body']+'</div></div>'
+        f=foot(p['cta']).replace('class="foot"','class="foot" style="margin-top:0"')
+        return '<html><head><style>'+CSS+'</style></head><body>'+glow+'<div class="wrap">'+top()+mid+f+'</div></body></html>'
     elif p['layout']=='define':
         glow='<div class="glow" style="left:-520px;top:-300px"></div>'
         defs=''.join(f'<div class="df{" hi" if d[0]=="hi" else ""}"><i>{i}.</i><div>{d[1]}</div></div>' for i,d in enumerate(p['defs'],1))

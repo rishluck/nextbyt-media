@@ -47,6 +47,9 @@ h2{margin-top:22px;font-weight:500;font-size:78px;line-height:1.05;letter-spacin
 .sn{font-family:'Cormorant';font-style:italic;font-weight:500;font-size:64px;color:#d4a070;line-height:1}
 .get{margin-top:48px;border:1px solid #2a2018;background:#141010;border-radius:28px;padding:30px 36px;display:flex;gap:26px;align-items:center}
 .get .k{flex:none;font-family:'Josefin';letter-spacing:5px;font-size:20px;text-transform:uppercase;color:#0d0a09;background:linear-gradient(#ee8a4c,#cf6429);border-radius:999px;padding:12px 22px}
+.tr{display:flex;align-items:baseline;gap:28px}.tr .tn{font-family:'Cormorant';font-style:italic;font-weight:500;font-size:200px;line-height:.8;color:#d4a070}
+.tr .tl{font-family:'Josefin';letter-spacing:7px;font-size:24px;color:#f0a46e;text-transform:uppercase;padding-bottom:18px;border-bottom:2px solid #cf6429}
+.vis{margin-top:48px;height:230px;border-radius:28px;border:1px solid #2a2018;background:#141010;position:relative;overflow:hidden}
 .get .v{font-size:31px;font-weight:300;line-height:1.35;color:#f5f0ea}'''
 def slide(s,i,n):
     top=f'<div class="top"><div class="brand">{MARK}<div class="word">NEXT<span>BYT</span></div></div><div class="num">{i:02d} / {n:02d}</div></div>'
@@ -63,6 +66,9 @@ def slide(s,i,n):
         names=s['steps']; k=s['i']
         rail=''.join(f'<div class="st{" on" if j==k else (" done" if j<k else "")}"><div class="dot">{"&#10003;" if j<k else j+1}</div><div class="lb">{nm}</div></div>' for j,nm in enumerate(names))
         mid=f'<div class="rail" style="margin-top:90px">{rail}</div><div class="mid"><div class="sn">Step {k+1:02d}</div><h2>{s["h2"]}</h2><div class="fx">{s["fx"]}</div><div class="get"><div class="k">You get</div><div class="v">{s["get"]}</div></div></div>'
+        foot='<div class="foot"><div class="swipe">Swipe &rarr;</div><div class="url">NEXTBYT.UK</div></div>'
+    elif s['kind']=='trend':
+        mid='<div class="mid"><div class="tr"><div class="tn">'+s['n']+'</div><div class="tl">'+s.get('label','Trend')+'</div></div><h2 style="margin-top:46px">'+s['h2']+'</h2><div class="fx">'+s['fx']+'</div>'+(('<div class="vis">'+s['vis']+'</div>') if s.get('vis') else '')+'<div class="get"><div class="k">'+s.get('k','Try this')+'</div><div class="v">'+s['get']+'</div></div></div>'
         foot='<div class="foot"><div class="swipe">Swipe &rarr;</div><div class="url">NEXTBYT.UK</div></div>'
     elif s['kind']=='project':
         mid=f'<div class="pj"><div class="tag">{s["tag"]}</div><h2>{s["h2"]}</h2><div class="fx">{s["fx"]}</div><div class="shot"><div class="sb"><i></i><i></i><i></i></div><img src="{s["img"]}" style="object-position:{s.get("pos","top center")}"></div></div>'

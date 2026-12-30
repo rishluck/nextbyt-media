@@ -1,0 +1,63 @@
+{
+"slug": "2027-01-08-trends-2027",
+"slides": [
+{
+"kind": "cover",
+"tag": "Save this &middot; 2027",
+"h1": "Web design trends worth <em>stealing.</em>",
+"sub": "Five 2027 trends that help a small business website bring in enquiries. Skip the gimmicks, keep these."
+},
+{
+"kind": "trend",
+"n": "01",
+"label": "Made to move",
+"h2": "Motion with a <em>purpose.</em>",
+"fx": "Buttons that respond, sections that ease in as you scroll. Used lightly, movement guides the eye to what matters.",
+"get": "Animate one thing per page: your main button.",
+"vis": "<div style=\"position:absolute;inset:0;display:flex;align-items:center;justify-content:center\"><div style=\"position:absolute;display:flex;align-items:center;gap:14px;border-radius:999px;padding:10px 10px 10px 30px;font-size:26px;font-weight:500;background:#cf6429;color:transparent;opacity:0.12;transform:translateX(-150px)\">Book a chat<b style=\"width:44px;height:44px\"></b></div><div style=\"position:absolute;display:flex;align-items:center;gap:14px;border-radius:999px;padding:10px 10px 10px 30px;font-size:26px;font-weight:500;background:#cf6429;color:transparent;opacity:0.25;transform:translateX(-100px)\">Book a chat<b style=\"width:44px;height:44px\"></b></div><div style=\"position:absolute;display:flex;align-items:center;gap:14px;border-radius:999px;padding:10px 10px 10px 30px;font-size:26px;font-weight:500;background:#cf6429;color:transparent;opacity:0.45;transform:translateX(-50px)\">Book a chat<b style=\"width:44px;height:44px\"></b></div><div style=\"position:relative;display:flex;align-items:center;gap:14px;border-radius:999px;padding:10px 10px 10px 30px;font-size:26px;font-weight:500;background:linear-gradient(#ee8a4c,#cf6429);color:#0d0a09;box-shadow:0 0 0 14px rgba(207,100,41,.15),0 18px 50px rgba(207,100,41,.4)\">Book a chat<b style=\"width:44px;height:44px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center\">&rarr;</b></div></div>"
+},
+{
+"kind": "trend",
+"n": "02",
+"label": "Bento grids",
+"h2": "Tiles that each do <em>one job.</em>",
+"fx": "Grids of different-sized tiles scan fast on a laptop and stack neatly into one scroll on a phone.",
+"get": "Turn your services into tiles: one service, one line, one link.",
+"vis": "<div style=\"position:absolute;inset:22px;display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:1fr 1fr;gap:14px\"><div style=\"grid-row:span 2;border-radius:18px;background:linear-gradient(135deg,#3a2216,#1c1614);border:1px solid #cf6429;padding:20px;font-size:24px;color:#d4a070;display:flex;align-items:flex-end\">Hero</div><div style=\"border-radius:18px;background:#1c1614;border:1px solid #2a2018;padding:16px;font-size:20px;color:#9a8a82;display:flex;align-items:flex-end\">Services</div><div style=\"border-radius:18px;background:#1c1614;border:1px solid #2a2018;padding:16px;font-size:20px;color:#9a8a82;display:flex;align-items:flex-end\">Reviews</div><div style=\"border-radius:18px;background:#1c1614;border:1px solid #2a2018;padding:16px;font-size:20px;color:#9a8a82;display:flex;align-items:flex-end\">Book</div><div style=\"border-radius:18px;background:#1c1614;border:1px solid #2a2018;padding:16px;font-size:20px;color:#9a8a82;display:flex;align-items:flex-end\">Contact</div></div>"
+},
+{
+"kind": "trend",
+"n": "03",
+"label": "Plain language",
+"h2": "Answer the question <em>first.</em>",
+"fx": "People, Google and AI search all reward pages that say what you do, where, and for whom in the very first line.",
+"get": "Rewrite your homepage headline so a stranger gets it in three seconds.",
+"vis": "<div style=\"position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;gap:22px;padding:0 40px\"><div style=\"font-size:32px;color:#5a4a42;text-decoration:line-through;text-decoration-color:#cf6429;text-decoration-thickness:3px\">Welcome to our website</div><div style=\"font-size:40px;font-weight:500;color:#f5f0ea;letter-spacing:-1px\">Your local florist in <span style=\"font-family:Cormorant;font-style:italic;color:#d4a070;font-size:1.12em\">Nottingham.</span></div></div>"
+},
+{
+"kind": "trend",
+"n": "04",
+"label": "Human texture",
+"h2": "Real beats <em>perfect.</em>",
+"fx": "After a year of glossy AI images, real photos stand out: your team, your premises, your actual products.",
+"get": "Swap one stock photo for a real one this month.",
+"vis": "<div style=\"position:absolute;inset:22px;display:flex;gap:18px\"><div style=\"flex:1;border-radius:18px;background:repeating-linear-gradient(45deg,#1c1614 0 14px,#181210 14px 28px);border:1px dashed #3a2e28;display:flex;align-items:center;justify-content:center;font-size:24px;color:#5a4a42;text-decoration:line-through\">Generic stock</div><div style=\"flex:1;border-radius:18px;background:radial-gradient(circle at 30% 30%,#5a3220,#1c1614);border:1px solid #cf6429;display:flex;align-items:center;justify-content:center;font-size:24px;color:#d4a070\">&#10003;&nbsp; Your real shop</div></div>"
+},
+{
+"kind": "trend",
+"n": "05",
+"label": "Accessible by default",
+"h2": "Easy for <em>everyone.</em>",
+"fx": "Readable text, strong contrast and big tap targets are now the baseline. They help every visitor, especially on a phone.",
+"get": "Make body text at least 16px and buttons easy to tap.",
+"vis": "<div style=\"position:absolute;inset:0;display:flex;align-items:center;justify-content:space-around\"><div style=\"display:flex;align-items:baseline;gap:14px\"><span style=\"font-size:96px;font-weight:500;color:#f5f0ea\">Aa</span><span style=\"font-family:Josefin;letter-spacing:4px;font-size:22px;color:#f0a46e\">16PX+</span></div><div style=\"display:flex;align-items:center;gap:20px\"><div style=\"width:110px;height:110px;border-radius:50%;border:2px dashed #cf6429;display:flex;align-items:center;justify-content:center\"><div style=\"width:72px;height:72px;border-radius:50%;background:linear-gradient(#ee8a4c,#cf6429)\"></div></div><span style=\"font-family:Josefin;letter-spacing:4px;font-size:22px;color:#f0a46e\">BIG TAPS</span></div></div>"
+},
+{
+"kind": "end",
+"tag": "Starter &pound;399 &middot; Growth &pound;899",
+"h1": "Ready for <em>2027?</em>",
+"sub": "Websites, Shopify stores and brands from a friendly Nottingham studio. Weeks, not months.",
+"cta": "Book a chat"
+}
+]
+}
