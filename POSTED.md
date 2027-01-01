@@ -46,3 +46,4 @@ Unused (built 2 Dec, replaced by portfolio posts, free for a later week): hire-q
 | 2027-01-11 | New year, same old website? Free website check, DM "CHECK" (lead driver), Unsplash photo graded warm | Image (single.py photo layout) | 2027/01/2027-01-11-same-website.png |
 | 2027-01-12 | ProDrive car care website concept, "From scroll to booked in three taps" (cursor taps Book, picks a service, confirms) (portfolio concept from nextbyt.uk) | Reel (12 s, reel_taps.html) | 2027/01/2027-01-12-prodrive-three-taps.mp4 |
 | 2027-01-13 | Website fix No. 04: your contact form asks for too much (three boxes, phone optional, say when you reply) | Reel (10 s, reel_fix_04.html) | 2027/01/2027-01-13-website-fix-04.mp4 |
+| 2027-01-01 (18:00) | Happy new year celebration: copper and gold 3D "2027" (Higgsfield image, 0.75 credits, 1.64 left), thank-you message | Image (newyear_photo.html, rendered in the Higgsfield sandbox) | Buffer asset 6b37a8086e8ec2f4b1539973 |
